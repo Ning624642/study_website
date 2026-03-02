@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>圆柱体体积 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>圆柱体体积</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">V = πr²h</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>V</strong>：圆柱体的体积</li>
+                            <li><strong>π</strong>：圆周率，约等于3.14159</li>
+                            <li><strong>r</strong>：圆柱体底面圆的半径</li>
+                            <li><strong>h</strong>：圆柱体的高度</li>
+                            <li><strong>πr²</strong>：圆柱体底面圆的面积</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>推导基础：棱柱体积公式</strong></p>
+                        <p>圆柱体可以看作是一种特殊的棱柱，其底面是圆形。棱柱的体积公式为：( V = S_base × h )，其中 (S_base) 是底面积，(h) 是高度。</p>
+                        
+                        <p><strong>圆柱体体积推导</strong></p>
+                        <ol>
+                            <li>圆柱体的底面是一个圆，圆的面积公式为：( S_base = πr² )</li>
+                            <li>将底面积代入棱柱体积公式</li>
+                            <li>得到圆柱体体积：( V = πr² × h = πr²h )</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：所有直圆柱体（母线与底面垂直的圆柱体）</li>
+                            <li><strong>参数限制</strong>：半径 (r) 和高度 (h) 必须为正数</li>
+                            <li><strong>单位要求</strong>：半径和高度的单位必须一致，体积单位为长度单位的立方</li>
+                            <li><strong>特殊情况</strong>：当 (r = 0) 时，圆柱体退化为一条线，体积为0</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>向量点积几何意义解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('向量点积几何意义解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">向量点积几何意义解析</h1>
+        </header>
+        
+        <main>
+            <a href="../algebra_formulas.html" class="back-button">返回代数公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>向量点积的几何意义</h2>
+                    <div class="formula-display">a·b = |a||b|cosθ</div>
+                    
+                    <h3>核心定义与符号说明</h3>
+                    <p>向量点积的几何意义表示一个向量在另一个向量方向上的投影长度与另一个向量长度的乘积。</p>
+                    <p>其中：</p>
+                    <p>a 和 b 是两个非零向量</p>
+                    <p>|a| 是向量a的模长（长度）</p>
+                    <p>|b| 是向量b的模长（长度）</p>
+                    <p>θ 是向量a和向量b之间的夹角（0 ≤ θ ≤ π）</p>
+                    <p>cosθ 是夹角的余弦值</p>
+                    
+                    <h3>推导过程与推导逻辑</h3>
+                    <p>向量点积的几何意义可以通过投影的概念推导得出：</p>
+                    <p>1. 向量b在向量a方向上的投影长度为 |b|cosθ</p>
+                    <p>2. 向量a在向量b方向上的投影长度为 |a|cosθ</p>
+                    <p>3. 点积a·b表示向量a的长度乘以向量b在a方向上的投影长度，即 |a|(|b|cosθ) = |a||b|cosθ</p>
+                    <p>这个公式将向量的点积运算与几何直观联系起来，揭示了点积的本质含义。</p>
+                    
+                    <h3>使用条件与边界限制</h3>
+                    <p>1. 仅适用于非零向量</p>
+                    <p>2. 夹角θ的范围为0 ≤ θ ≤ π</p>
+                    <p>3. 当θ = 0°时，cosθ = 1，点积最大，等于|a||b|</p>
+                    <p>4. 当θ = 90°时，cosθ = 0，点积为0</p>
+                    <p>5. 当θ = 180°时，cosθ = -1，点积最小，等于-|a||b|</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>例：已知向量a的模长为5，向量b的模长为3，它们之间的夹角为60°，求a·b</p>
+                    <p>使用公式：a·b = |a||b|cosθ = 5×3×cos60° = 15×0.5 = 7.5</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

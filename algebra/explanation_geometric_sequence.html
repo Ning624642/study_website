@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>等比数列通项公式解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('等比数列通项公式解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">等比数列通项公式解析</h1>
+        </header>
+        
+        <main>
+            <a href="../algebra_formulas.html" class="back-button">返回代数公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>等比数列通项公式</h2>
+                    <div class="formula-display">aₙ = a₁qⁿ⁻¹</div>
+                    
+                    <h3>核心定义与符号说明</h3>
+                    <p>等比数列通项公式用于计算等比数列中任意一项的值。</p>
+                    <p>其中：</p>
+                    <p>aₙ 表示第n项</p>
+                    <p>a₁ 表示首项</p>
+                    <p>q 表示公比（q ≠ 0）</p>
+                    <p>n 表示项数</p>
+                    
+                    <h3>推导过程与推导逻辑</h3>
+                    <p>等比数列的通项公式可以通过观察数列的规律推导得出：</p>
+                    <p>等比数列的定义是每一项与它前一项的比值等于同一个常数（公比q）</p>
+                    <p>因此：</p>
+                    <p>a₂ = a₁q</p>
+                    <p>a₃ = a₂q = a₁q²</p>
+                    <p>a₄ = a₃q = a₁q³</p>
+                    <p>... 以此类推</p>
+                    <p>第n项：aₙ = a₁qⁿ⁻¹</p>
+                    
+                    <h3>使用条件与边界限制</h3>
+                    <p>1. 仅适用于等比数列</p>
+                    <p>2. 公比 q ≠ 0</p>
+                    <p>3. n 必须是正整数</p>
+                    <p>4. 当 q = 1 时，等比数列退化为常数列：aₙ = a₁</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>例：求等比数列 2, 4, 8, 16, ... 的第5项</p>
+                    <p>这里 a₁ = 2，q = 4/2 = 2，n = 5</p>
+                    <p>使用公式：a₅ = 2×2⁵⁻¹ = 2×2⁴ = 2×16 = 32</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>椭圆的离心率 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>椭圆的离心率</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">e = c/a (0 < e < 1)</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>e</strong>：椭圆的离心率</li>
+                            <li><strong>c</strong>：椭圆的半焦距（焦点到中心的距离）</li>
+                            <li><strong>a</strong>：椭圆的长半轴</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>定义推导</strong></p>
+                        <p>离心率是描述椭圆扁平程度的参数，它定义为焦点到中心的距离与长半轴的比值。</p>
+                        
+                        <ol>
+                            <li>在椭圆中，我们已经知道c² = a² - b²</li>
+                            <li>离心率e定义为：e = c/a</li>
+                            <li>由于c < a（因为c² = a² - b² < a²），所以0 < e < 1</li>
+                            <li>当e趋近于0时，c趋近于0，b趋近于a，椭圆趋近于圆形</li>
+                            <li>当e趋近于1时，c趋近于a，b趋近于0，椭圆变得非常扁平</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：所有椭圆</li>
+                            <li><strong>参数限制</strong>：0 < e < 1</li>
+                            <li><strong>几何意义</strong>：离心率越大，椭圆越扁平；离心率越小，椭圆越接近圆形</li>
+                            <li><strong>特殊情况</strong>：当e = 0时，椭圆退化为圆（此时a = b，c = 0）</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

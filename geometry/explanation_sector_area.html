@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>扇形面积 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>扇形面积</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">S = (1/2)r²θ</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>S</strong>：扇形的面积</li>
+                            <li><strong>r</strong>：扇形所在圆的半径</li>
+                            <li><strong>θ</strong>：扇形的圆心角（弧度制，即弧长与半径的比值）</li>
+                            <li><strong>r²θ</strong>：半径平方乘以圆心角</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>推导方法：比例法</strong></p>
+                        <ol>
+                            <li>圆的面积公式：( S_圆 = πr² )</li>
+                            <li>圆的圆心角为 (2π) 弧度（整个圆周）</li>
+                            <li>扇形的圆心角为 (θ) 弧度，占整个圆周的比例为：( θ / 2π )</li>
+                            <li>因此扇形的面积：( S = (θ / 2π) × πr² = (1/2)r²θ )</li>
+                        </ol>
+                        
+                        <p><strong>另一种形式（角度制）</strong></p>
+                        <p>如果圆心角使用角度制 (α)，则需要转换为弧度制：( θ = απ / 180 )</p>
+                        <p>代入公式得到角度制的扇形面积公式：</p>
+                        <div class="formula-display">
+                            <span class="formula">S = (α/360)πr²</span>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：所有扇形（圆的一部分，由圆心角和对应的弧围成）</li>
+                            <li><strong>角度单位</strong>：使用公式 (S = (1/2)r²θ) 时，圆心角必须使用弧度制</li>
+                            <li><strong>参数限制</strong>：半径 (r) 必须大于0，圆心角 (θ) 必须满足 0 < θ ≤ 2π</li>
+                            <li><strong>特殊情况</strong>：当 θ = 2π 时，扇形退化为整个圆，公式变为 (S = πr²)</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

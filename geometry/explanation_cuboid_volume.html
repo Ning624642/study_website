@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>长方体体积 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>长方体体积</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">V = abc</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>V</strong>：长方体的体积</li>
+                            <li><strong>a</strong>：长方体的长度（长）</li>
+                            <li><strong>b</strong>：长方体的宽度（宽）</li>
+                            <li><strong>c</strong>：长方体的高度（高）</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>推导基础：体积单位定义</strong></p>
+                        <p>体积的基本单位是边长为1的立方体（1×1×1），其体积定义为1立方单位。</p>
+                        
+                        <p><strong>长方体体积推导</strong></p>
+                        <ol>
+                            <li>考虑一个长为 (a)，宽为 (b)，高为 (c) 的长方体</li>
+                            <li>可以将长方体划分为 (a) 层，每层包含 (b × c) 个1×1×1的小立方体</li>
+                            <li>长方体包含的小立方体总数为：( a × b × c ) 个</li>
+                            <li>因此长方体的体积：( V = abc ) 立方单位</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：所有长方体（六个面都是矩形的直棱柱）</li>
+                            <li><strong>参数限制</strong>：长、宽、高 (a, b, c) 必须为正数</li>
+                            <li><strong>单位要求</strong>：长、宽、高的单位必须一致，体积单位为长度单位的立方</li>
+                            <li><strong>特殊情况</strong>：当 (a = b = c) 时，长方体退化为正方体，体积公式变为 (V = a³)</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

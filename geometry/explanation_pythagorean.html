@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>勾股定理 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>勾股定理</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">a² + b² = c²</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>a, b</strong>：直角三角形的两条直角边长度</li>
+                            <li><strong>c</strong>：直角三角形的斜边长度（与直角相对的边）</li>
+                            <li><strong>²</strong>：表示平方运算（乘以自身）</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>推导方法：面积法</strong></p>
+                        <ol>
+                            <li>考虑一个边长为 ( a + b ) 的大正方形，内部放置四个全等的直角三角形（直角边为 ( a, b )，斜边为 ( c )），形成一个边长为 ( c ) 的小正方形</li>
+                            <li>大正方形的面积：( (a + b)² = a² + 2ab + b² )</li>
+                            <li>四个直角三角形的总面积：( 4 × (1/2)ab = 2ab )</li>
+                            <li>小正方形的面积：( c² )</li>
+                            <li>根据面积关系：大正方形面积 = 四个三角形面积 + 小正方形面积</li>
+                            <li>代入得：( a² + 2ab + b² = 2ab + c² )</li>
+                            <li>化简后得到勾股定理：( a² + b² = c² )</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：仅适用于直角三角形（必须有一个角为90°）</li>
+                            <li><strong>边长限制</strong>：( a, b, c ) 均为正数，且 ( a + b > c )（三角形两边之和大于第三边）</li>
+                            <li><strong>逆定理</strong>：若三角形三边满足 ( a² + b² = c² )，则该三角形为直角三角形</li>
+                            <li><strong>特殊情况</strong>：当 ( a = b ) 时，为等腰直角三角形，此时 ( c = asqrt{2} )</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

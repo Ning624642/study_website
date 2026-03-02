@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>三角形面积（正弦公式） - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>三角形面积（正弦公式）</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">S = (1/2)ab sinC</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>S</strong>：三角形的面积</li>
+                            <li><strong>a, b</strong>：三角形的任意两条边长</li>
+                            <li><strong>C</strong>：边长 (a) 和 (b) 的夹角（弧度或角度均可，需与sin函数单位一致）</li>
+                            <li><strong>sinC</strong>：角 (C) 的正弦值</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>推导方法：基于底乘高公式</strong></p>
+                        <ol>
+                            <li>设三角形一边 (a) 为底，对应的高为 (h)</li>
+                            <li>根据三角函数定义，高 (h = b sinC)（因为sinC = 对边/斜边 = h/b）</li>
+                            <li>已知三角形面积的底乘高公式：( S = (1/2) × 底 × 高 )</li>
+                            <li>将底 = (a)，高 = (b sinC) 代入公式</li>
+                            <li>得到：( S = (1/2)ab sinC )</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：任意三角形（锐角、直角、钝角三角形均适用）</li>
+                            <li><strong>角度限制</strong>：角 (C) 必须是边长 (a) 和 (b) 的夹角，即两边的公共角</li>
+                            <li><strong>单位要求</strong>：边长单位必须统一，角度单位需与正弦函数使用的单位一致</li>
+                            <li><strong>特殊情况</strong>：当 (C = 90°) 时，(sin90° = 1)，公式退化为直角三角形面积公式：( S = (1/2)ab )</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

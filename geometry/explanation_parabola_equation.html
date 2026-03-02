@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>抛物线标准方程 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>抛物线标准方程</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">y² = 4px (p > 0)</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>(x, y)</strong>：抛物线上任意一点的坐标</li>
+                            <li><strong>p</strong>：抛物线的焦距参数，p > 0</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>定义推导</strong></p>
+                        <p>抛物线的定义是：平面上到一个定点（焦点）和一条定直线（准线）的距离相等的所有点组成的图形。</p>
+                        
+                        <ol>
+                            <li>设焦点F的坐标为(p, 0)，准线为直线x = -p</li>
+                            <li>设抛物线上任意一点P的坐标为(x, y)</li>
+                            <li>点P到焦点F的距离为√[(x - p)² + y²]</li>
+                            <li>点P到准线x = -p的距离为|x - (-p)| = x + p</li>
+                            <li>根据抛物线的定义，这两个距离相等：√[(x - p)² + y²] = x + p</li>
+                            <li>两边平方：(x - p)² + y² = (x + p)²</li>
+                            <li>展开并整理：x² - 2px + p² + y² = x² + 2px + p²</li>
+                            <li>化简得到抛物线的标准方程：y² = 4px</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：焦点在x轴正半轴上的抛物线</li>
+                            <li><strong>参数限制</strong>：p > 0</li>
+                            <li><strong>开口方向</strong>：当p > 0时，抛物线开口向右</li>
+                            <li><strong>其他情况</strong>：根据焦点位置的不同，抛物线有其他标准方程形式</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

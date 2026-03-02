@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>平行四边形面积 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>平行四边形面积</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">S = ah</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>S</strong>：平行四边形的面积</li>
+                            <li><strong>a</strong>：平行四边形的任意一条边长（作为底边）</li>
+                            <li><strong>h</strong>：这条底边对应的高（从对边到底边的垂直距离）</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>推导方法：割补法</strong></p>
+                        <ol>
+                            <li>考虑一个平行四边形，以边 (a) 为底，高为 (h)</li>
+                            <li>从一个顶点作底边的高，将平行四边形分成一个直角三角形和一个直角梯形</li>
+                            <li>将直角三角形平移到梯形的另一侧，形成一个矩形</li>
+                            <li>这个矩形的长为 (a)，宽为 (h)，面积为 ( a × h )</li>
+                            <li>由于面积在割补中保持不变，因此平行四边形的面积：( S = ah )</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：所有平面平行四边形（对边平行且相等的四边形）</li>
+                            <li><strong>参数要求</strong>：必须知道一条边长（底）以及这条底边对应的高</li>
+                            <li><strong>单位要求</strong>：底和高的单位必须一致，面积单位为底高单位的平方</li>
+                            <li><strong>注意事项</strong>：高必须是从对边到底边的垂直距离，而不是相邻边的长度</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

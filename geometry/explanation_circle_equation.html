@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>圆的标准方程 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>圆的标准方程</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">(x - a)² + (y - b)² = r²</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>(x, y)</strong>：圆上任意一点的坐标</li>
+                            <li><strong>(a, b)</strong>：圆心的坐标</li>
+                            <li><strong>r</strong>：圆的半径</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>定义推导</strong></p>
+                        <p>圆的定义是：平面上到定点（圆心）的距离等于定长（半径）的所有点组成的图形。</p>
+                        
+                        <ol>
+                            <li>设圆心坐标为 (O(a, b))，半径为 (r)</li>
+                            <li>设圆上任意一点为 (P(x, y))</li>
+                            <li>根据圆的定义，点 (P) 到圆心 (O) 的距离等于半径 (r)</li>
+                            <li>使用两点间距离公式计算距离：( |OP| = √[(x - a)² + (y - b)²] = r )</li>
+                            <li>两边平方得到圆的标准方程：( (x - a)² + (y - b)² = r² )</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：平面直角坐标系中的所有圆</li>
+                            <li><strong>参数限制</strong>：半径 (r) 必须为正数</li>
+                            <li><strong>特殊情况</strong>：
+                                <ul>
+                                    <li>当圆心在原点 (a = 0, b = 0) 时，方程简化为：( x² + y² = r² )</li>
+                                    <li>当 (r = 0) 时，方程表示一个点 (a, b)，称为点圆</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

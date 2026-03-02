@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>双曲线标准方程 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>双曲线标准方程</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">x²/a² - y²/b² = 1</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>(x, y)</strong>：双曲线上任意一点的坐标</li>
+                            <li><strong>a</strong>：双曲线的实半轴（实轴的一半）</li>
+                            <li><strong>b</strong>：双曲线的虚半轴（虚轴的一半）</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>定义推导</strong></p>
+                        <p>双曲线的定义是：平面上到两个定点（焦点）的距离之差的绝对值为常数的所有点组成的图形。</p>
+                        
+                        <ol>
+                            <li>设两个焦点分别为 (F₁(-c, 0)) 和 (F₂(c, 0))，距离之差的绝对值为 (2a)</li>
+                            <li>设双曲线上任意一点为 (P(x, y))</li>
+                            <li>根据定义，||PF₁| - |PF₂|| = 2a</li>
+                            <li>使用两点间距离公式：|√[(x + c)² + y²] - √[(x - c)² + y²]| = 2a</li>
+                            <li>移项并平方：√[(x + c)² + y²] = √[(x - c)² + y²] ± 2a</li>
+                            <li>再次平方并整理：(c² - a²)x² - a²y² = a²(c² - a²)</li>
+                            <li>令 b² = c² - a²，得到标准方程：x²/a² - y²/b² = 1</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：平面直角坐标系中，焦点在x轴上的双曲线</li>
+                            <li><strong>参数限制</strong>：a > 0，b > 0，c = √(a² + b²) > a</li>
+                            <li><strong>几何性质</strong>：双曲线有两条渐近线，方程为y = ±(b/a)x</li>
+                            <li><strong>特殊情况</strong>：当a = b时，称为等轴双曲线</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>概率统计公式</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>概率统计公式</h1>
+        </header>
+        
+        <main>
+            <a href="math_formulas.html" class="back-button">返回数学公式</a>
+            
+            <section class="formulas-section">
+                <!-- 左侧列 -->
+                <div class="formulas-column">
+                    <!-- 常用公式 -->
+                    <div class="common-formulas">
+                        <h3>常用公式</h3>
+                        <ul class="formula-list">
+                            <li class="formula-item">
+                                <h3>概率基本公式</h3>
+                                <div class="formula-content">P(A) = n(A)/n(S)</div>
+                                <p>事件A的概率等于A包含的基本事件数除以样本空间S的基本事件总数</p>
+                            </li>
+                            
+                            <li class="formula-item">
+                                <h3>加法公式</h3>
+                                <div class="formula-content">P(A∪B) = P(A) + P(B) - P(A∩B)</div>
+                                <p>两个事件并集的概率</p>
+                            </li>
+                            
+                            <li class="formula-item">
+                                <h3>条件概率</h3>
+                                <div class="formula-content">P(A|B) = P(A∩B)/P(B)</div>
+                                <p>在事件B发生的条件下事件A发生的概率</p>
+                            </li>
+                            
+                            <li class="formula-item">
+                                <h3>期望公式</h3>
+                                <div class="formula-content">E(X) = ΣxP(x)</div>
+                                <p>离散型随机变量的数学期望</p>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 概率公式 -->
+                    <h3 class="formula-category">概率公式</h3>
+                    <ul class="formula-list">
+                        <li class="formula-item">
+                            <h3>乘法公式</h3>
+                            <div class="formula-content">P(A∩B) = P(A)P(B|A) = P(B)P(A|B)</div>
+                            <p>两个事件交集的概率</p>
+                        </li>
+                        
+                        <li class="formula-item">
+                            <h3>全概率公式</h3>
+                            <div class="formula-content">P(A) = ΣP(Bᵢ)P(A|Bᵢ)</div>
+                            <p>全概率公式</p>
+                        </li>
+                        
+                        <li class="formula-item">
+                            <h3>贝叶斯公式</h3>
+                            <div class="formula-content">P(Bᵢ|A) = [P(Bᵢ)P(A|Bᵢ)]/[ΣP(Bⱼ)P(A|Bⱼ)]</div>
+                            <p>贝叶斯公式</p>
+                        </li>
+                        
+                        <li class="formula-item">
+                            <h3>独立事件</h3>
+                            <div class="formula-content">P(A∩B) = P(A)P(B)</div>
+                            <p>两个独立事件的概率</p>
+                        </li>
+                        
+                        <li class="formula-item">
+                            <h3>排列数</h3>
+                            <div class="formula-content">P(n,k) = n!/(n-k)!</div>
+                            <p>从n个不同元素中取出k个的排列数</p>
+                        </li>
+                        
+                        <li class="formula-item">
+                            <h3>组合数</h3>
+                            <div class="formula-content">C(n,k) = n!/[k!(n-k)!]</div>
+                            <p>从n个不同元素中取出k个的组合数</p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 右侧列 -->
+                <div class="formulas-column">
+                    <!-- 二级结论区域 -->
+                    <div class="secondary-conclusions">
+                        <!-- 统计公式 -->
+                        <h3 class="formula-category">统计公式</h3>
+                        <ul class="formula-list">
+                            <li class="formula-item">
+                                <h3>方差公式</h3>
+                                <div class="formula-content">Var(X) = E(X²) - [E(X)]²</div>
+                                <p>随机变量的方差</p>
+                            </li>
+                            
+                            <li class="formula-item">
+                                <h3>标准差</h3>
+                                <div class="formula-content">σ = √Var(X)</div>
+                                <p>随机变量的标准差</p>
+                            </li>
+                            
+                            <li class="formula-item">
+                                <h3>二项分布概率</h3>
+                                <div class="formula-content">P(X=k) = C(n,k)pᵏ(1-p)ⁿ⁻ᵏ</div>
+                                <p>二项分布的概率质量函数</p>
+                            </li>
+                            
+                            <li class="formula-item">
+                                <h3>二项分布期望</h3>
+                                <div class="formula-content">E(X) = np</div>
+                                <p>二项分布的数学期望</p>
+                            </li>
+                            
+                            <li class="formula-item">
+                                <h3>二项分布方差</h3>
+                                <div class="formula-content">Var(X) = np(1-p)</div>
+                                <p>二项分布的方差</p>
+                            </li>
+                            
+                            <li class="formula-item">
+                                <h3>正态分布概率密度</h3>
+                                <div class="formula-content">f(x) = (1/σ√(2π))e^[-(x-μ)²/(2σ²)]</div>
+                                <p>正态分布的概率密度函数</p>
+                            </li>
+                        </ul>
+                        
+                        <!-- 统计量 -->
+                        <h3 class="formula-category">统计量</h3>
+                        <ul class="formula-list">
+                            <li class="formula-item">
+                                <h3>样本均值</h3>
+                                <div class="formula-content">x̄ = (1/n)Σxᵢ</div>
+                                <p>样本均值</p>
+                            </li>
+                            
+                            <li class="formula-item">
+                                <h3>样本方差</h3>
+                                <div class="formula-content">s² = [1/(n-1)]Σ(xᵢ - x̄)²</div>
+                                <p>样本方差</p>
+                            </li>
+                            
+                            <li class="formula-item">
+                                <h3>样本标准差</h3>
+                                <div class="formula-content">s = √s²</div>
+                                <p>样本标准差</p>
+                            </li>
+                            
+                            <li class="formula-item">
+                                <h3>相关系数</h3>
+                                <div class="formula-content">r = [nΣxy - ΣxΣy]/√[(nΣx²-(Σx)²)(nΣy²-(Σy)²)]</div>
+                                <p>皮尔逊相关系数</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

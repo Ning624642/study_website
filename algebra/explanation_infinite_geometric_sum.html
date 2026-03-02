@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>无穷等比数列求和公式解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('无穷等比数列求和公式解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">无穷等比数列求和公式解析</h1>
+        </header>
+        
+        <main>
+            <a href="../algebra_formulas.html" class="back-button">返回代数公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>无穷等比数列求和公式</h2>
+                    <div class="formula-display">S = a₁/(1 - q) (|q| < 1)</div>
+                    
+                    <h3>核心定义与符号说明</h3>
+                    <p>无穷等比数列求和公式用于计算无穷等比数列的和，当公比的绝对值小于1时，数列的和收敛。</p>
+                    <p>其中：</p>
+                    <p>S 表示无穷等比数列的和</p>
+                    <p>a₁ 表示首项</p>
+                    <p>q 表示公比</p>
+                    <p>|q| < 1 是公式成立的条件</p>
+                    
+                    <h3>推导过程与推导逻辑</h3>
+                    <p>无穷等比数列求和公式可以通过有限等比数列求和公式的极限推导得出：</p>
+                    <p>有限等比数列求和公式为 Sₙ = a₁(1 - qⁿ)/(1 - q) (q ≠ 1)</p>
+                    <p>当 |q| < 1 时，n 趋近于无穷大时，qⁿ 趋近于 0</p>
+                    <p>因此，无穷等比数列的和为 S = limₙ→∞ Sₙ = limₙ→∞ a₁(1 - qⁿ)/(1 - q) = a₁(1 - 0)/(1 - q) = a₁/(1 - q)</p>
+                    
+                    <h3>使用条件与边界限制</h3>
+                    <p>1. 仅适用于等比数列</p>
+                    <p>2. 必须满足公比的绝对值小于1（|q| < 1），否则和不存在（发散）</p>
+                    <p>3. 公比 q ≠ 0</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>例：求无穷等比数列 1, 1/2, 1/4, 1/8, ... 的和</p>
+                    <p>这里 a₁ = 1，q = 1/2，|q| = 1/2 < 1</p>
+                    <p>使用公式：S = 1/(1 - 1/2) = 1/(1/2) = 2</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

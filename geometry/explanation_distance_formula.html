@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>两点间距离公式 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>两点间距离公式</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">d = √[(x₂ - x₁)² + (y₂ - y₁)²]</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>d</strong>：两点之间的距离</li>
+                            <li><strong>(x₁, y₁)</strong>：第一个点的坐标</li>
+                            <li><strong>(x₂, y₂)</strong>：第二个点的坐标</li>
+                            <li><strong>√</strong>：平方根符号</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>推导方法：勾股定理法</strong></p>
+                        <ol>
+                            <li>在平面直角坐标系中，考虑两点 (A(x₁, y₁)) 和 (B(x₂, y₂))</li>
+                            <li>过点 A 作垂直于 x 轴的直线，过点 B 作垂直于 y 轴的直线，两直线交于点 C(x₂, y₁)</li>
+                            <li>形成直角三角形 ABC，其中：
+                                <ul>
+                                    <li>AC 的长度为 |x₂ - x₁|（水平距离）</li>
+                                    <li>BC 的长度为 |y₂ - y₁|（垂直距离）</li>
+                                    <li>AB 为斜边，即两点间的距离 (d)</li>
+                                </ul>
+                            </li>
+                            <li>根据勾股定理：( d² = AC² + BC² )</li>
+                            <li>代入 AC 和 BC 的长度：( d² = (x₂ - x₁)² + (y₂ - y₁)² )</li>
+                            <li>两边取平方根：( d = √[(x₂ - x₁)² + (y₂ - y₁)²] )</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：平面直角坐标系中的任意两点</li>
+                            <li><strong>参数限制</strong>：坐标值可以是任意实数</li>
+                            <li><strong>单位要求</strong>：两个点的坐标必须使用相同的坐标系统和单位</li>
+                            <li><strong>特殊情况</strong>：
+                                <ul>
+                                    <li>当两点在同一条水平直线上（y₁ = y₂），公式简化为 ( d = |x₂ - x₁| )</li>
+                                    <li>当两点在同一条垂直直线上（x₁ = x₂），公式简化为 ( d = |y₂ - y₁| )</li>
+                                    <li>当两点重合（x₁ = x₂ 且 y₁ = y₂），距离为 0</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>根与系数的关系解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('根与系数的关系解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">根与系数的关系解析</h1>
+        </header>
+        
+        <main>
+            <a href="../algebra_formulas.html" class="back-button">返回代数公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>根与系数的关系（韦达定理）</h2>
+                    <div class="formula-display">x₁ + x₂ = -b/a, x₁x₂ = c/a</div>
+                    
+                    <h3>核心定义与符号说明</h3>
+                    <p>根与系数的关系，也称为韦达定理，描述了一元二次方程的根与系数之间的关系。</p>
+                    <p>其中：</p>
+                    <p>x₁、x₂ 是一元二次方程 ax² + bx + c = 0 的两个根</p>
+                    <p>a、b、c 是方程的系数（a ≠ 0）</p>
+                    <p>x₁ + x₂ = -b/a 表示两根之和等于 -b/a</p>
+                    <p>x₁x₂ = c/a 表示两根之积等于 c/a</p>
+                    
+                    <h3>推导过程与推导逻辑</h3>
+                    <p>韦达定理可以通过因式分解推导得出：</p>
+                    <p>对于一元二次方程 ax² + bx + c = 0（a ≠ 0），如果它有两个根 x₁ 和 x₂，那么可以表示为：</p>
+                    <p>a(x - x₁)(x - x₂) = 0</p>
+                    <p>展开左边：a(x² - (x₁ + x₂)x + x₁x₂) = ax² - a(x₁ + x₂)x + ax₁x₂</p>
+                    <p>与原方程 ax² + bx + c = 0 比较系数：</p>
+                    <p>-a(x₁ + x₂) = b ⇒ x₁ + x₂ = -b/a</p>
+                    <p>ax₁x₂ = c ⇒ x₁x₂ = c/a</p>
+                    
+                    <h3>使用条件与边界限制</h3>
+                    <p>1. 适用于一元二次方程 ax² + bx + c = 0（a ≠ 0）</p>
+                    <p>2. 无论方程有实数根还是复数根，韦达定理都成立</p>
+                    <p>3. 当判别式 Δ ≥ 0 时，方程有实数根，韦达定理仍适用</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>例：已知方程 x² - 5x + 6 = 0，求两根之和与两根之积</p>
+                    <p>这里 a = 1，b = -5，c = 6</p>
+                    <p>两根之和：x₁ + x₂ = -b/a = -(-5)/1 = 5</p>
+                    <p>两根之积：x₁x₂ = c/a = 6/1 = 6</p>
+                    <p>实际方程的根为 x₁ = 2，x₂ = 3，验证：2 + 3 = 5，2×3 = 6</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

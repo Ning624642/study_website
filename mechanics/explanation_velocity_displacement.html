@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>速度-位移公式解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('速度-位移公式解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">速度-位移公式解析</h1>
+        </header>
+        
+        <main>
+            <a href="../physics_1.html" class="back-button">返回物理必修一公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>速度-位移公式</h2>
+                    <div class="formula-display">v² - v₀² = 2ax</div>
+                    
+                    <h3>公式含义</h3>
+                    <p>速度-位移公式是匀变速直线运动的重要公式，它描述了物体的末速度、初速度、加速度和位移之间的关系，且不涉及时间。</p>
+                    <p>其中：</p>
+                    <p>v 表示物体的末速度</p>
+                    <p>v₀ 表示物体的初速度</p>
+                    <p>a 表示物体的加速度</p>
+                    <p>x 表示物体的位移</p>
+                    
+                    <h3>推导过程</h3>
+                    <p>由速度公式 v = v₀ + at，解出时间 t = (v - v₀)/a</p>
+                    <p>将t代入位移公式 x = v₀t + (1/2)at²，得到：</p>
+                    <p>x = v₀(v - v₀)/a + (1/2)a[(v - v₀)/a]²</p>
+                    <p>展开并化简：x = (v₀v - v₀²)/a + (v² - 2v₀v + v₀²)/(2a)</p>
+                    <p>通分后：x = (2v₀v - 2v₀² + v² - 2v₀v + v₀²)/(2a) = (v² - v₀²)/(2a)</p>
+                    <p>整理得：v² - v₀² = 2ax</p>
+                    
+                    <h3>物理意义</h3>
+                    <p>这个公式的优点是不涉及时间，当问题中不需要或不知道运动时间时，使用这个公式非常方便。它同样反映了匀变速直线运动中速度、位移和加速度的关系。</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>一辆汽车以20米/秒的速度行驶，刹车时的加速度为-5米/秒²，它能在30米内停下来吗？</p>
+                    <p>代入公式：v² - v₀² = 2ax</p>
+                    <p>0² - 20² = 2×(-5)×x</p>
+                    <p>-400 = -10x</p>
+                    <p>x = 40米</p>
+                    <p>所以汽车需要40米才能停下来，30米内不能停下来。</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

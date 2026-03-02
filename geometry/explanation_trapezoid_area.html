@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>梯形面积 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>梯形面积</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">S = (1/2)(a + b)h</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>S</strong>：梯形的面积</li>
+                            <li><strong>a, b</strong>：梯形的两条平行边（上底和下底）的长度</li>
+                            <li><strong>h</strong>：上底和下底之间的垂直距离（梯形的高）</li>
+                            <li><strong>(a + b)</strong>：上底和下底的长度之和</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>推导方法：分割成三角形和矩形</strong></p>
+                        <ol>
+                            <li>考虑一个梯形，上底为 (a)，下底为 (b)，高为 (h)</li>
+                            <li>从梯形的一个顶点作高，将梯形分成一个直角三角形和一个直角梯形</li>
+                            <li>直角三角形的底为 (b - a)，高为 (h)，面积为 (1/2)(b - a)h</li>
+                            <li>直角梯形可以看作矩形，长为 (a)，宽为 (h)，面积为 (ah)</li>
+                            <li>梯形总面积：( S = (1/2)(b - a)h + ah = (1/2)(a + b)h )</li>
+                        </ol>
+                        
+                        <p><strong>推导方法：两个梯形组成平行四边形</strong></p>
+                        <ol>
+                            <li>取一个与原梯形全等的梯形</li>
+                            <li>将两个梯形拼接成一个平行四边形，其底边为 (a + b)，高为 (h)</li>
+                            <li>平行四边形面积为：( (a + b)h )</li>
+                            <li>梯形面积是平行四边形面积的一半：( S = (1/2)(a + b)h )</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：所有平面梯形（有且仅有一组对边平行的四边形）</li>
+                            <li><strong>参数要求</strong>：必须知道上底、下底的长度和高的长度</li>
+                            <li><strong>单位要求</strong>：所有长度单位必须一致，面积单位为长度单位的平方</li>
+                            <li><strong>特殊情况</strong>：当 (a = b) 时，梯形退化为平行四边形，公式变为 ( S = ah )</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>直线斜率公式 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>直线斜率公式</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">k = (y₂ - y₁)/(x₂ - x₁)</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>k</strong>：直线的斜率</li>
+                            <li><strong>(x₁, y₁)</strong>：直线上第一个点的坐标</li>
+                            <li><strong>(x₂, y₂)</strong>：直线上第二个点的坐标</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>定义推导</strong></p>
+                        <p>斜率是表示一条直线(或曲线的切线)关于(横)坐标轴倾斜程度的量。通常用直线(或曲线的切线)与(横)坐标轴夹角的正切，或两点的纵坐标之差与横坐标之差的比来表示。</p>
+                        
+                        <ol>
+                            <li>在平面直角坐标系中，考虑直线上的两点 (P₁(x₁, y₁)) 和 (P₂(x₂, y₂))</li>
+                            <li>过点 P₁ 作垂直于 x 轴的直线，过点 P₂ 作垂直于 y 轴的直线，两直线交于点 Q(x₂, y₁)</li>
+                            <li>形成直角三角形 P₁P₂Q，其中：
+                                <ul>
+                                    <li>水平变化量：Δx = x₂ - x₁（也称为"run"）</li>
+                                    <li>垂直变化量：Δy = y₂ - y₁（也称为"rise"）</li>
+                                </ul>
+                            </li>
+                            <li>斜率定义为垂直变化量与水平变化量的比值：( k = Δy/Δx = (y₂ - y₁)/(x₂ - x₁) )</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：平面直角坐标系中的任意直线（除垂直于x轴的直线外）</li>
+                            <li><strong>参数限制</strong>：
+                                <ul>
+                                    <li>x₁ ≠ x₂，否则分母为0，斜率不存在（垂直直线）</li>
+                                    <li>坐标值可以是任意实数</li>
+                                </ul>
+                            </li>
+                            <li><strong>单位要求</strong>：两个点的坐标必须使用相同的坐标系统和单位</li>
+                            <li><strong>特殊情况</strong>：
+                                <ul>
+                                    <li>当 y₁ = y₂ 时，直线平行于x轴，斜率 k = 0</li>
+                                    <li>当 x₁ = x₂ 时，直线垂直于x轴，斜率不存在</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

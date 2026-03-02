@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自由落体公式解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('自由落体公式解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">自由落体公式解析</h1>
+        </header>
+        
+        <main>
+            <a href="../physics_1.html" class="back-button">返回物理必修一公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>自由落体公式</h2>
+                    <div class="formula-display">h = (1/2)gt², v = gt</div>
+                    
+                    <h3>公式含义</h3>
+                    <p>自由落体公式描述了物体仅在重力作用下从静止开始下落的运动规律。</p>
+                    <p>其中：</p>
+                    <p>h 表示物体下落的高度</p>
+                    <p>g 表示重力加速度（约为9.8米/秒²）</p>
+                    <p>t 表示下落时间</p>
+                    <p>v 表示物体的瞬时速度</p>
+                    
+                    <h3>推导过程</h3>
+                    <p>自由落体运动是初速度为0（v₀=0），加速度为g的匀变速直线运动。</p>
+                    <p>将v₀=0和a=g代入匀变速直线运动公式：</p>
+                    <p>位移公式：x = v₀t + (1/2)at² → h = 0 + (1/2)gt² = (1/2)gt²</p>
+                    <p>速度公式：v = v₀ + at → v = 0 + gt = gt</p>
+                    
+                    <h3>物理意义</h3>
+                    <p>自由落体公式表明，物体下落的高度与时间的平方成正比，速度与时间成正比。这是匀加速直线运动的一个特例。</p>
+                    <p>需要注意的是，自由落体运动忽略了空气阻力的影响。</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>一个苹果从19.6米高的树上落下，多长时间后落地？落地时的速度是多少？</p>
+                    <p>代入位移公式：19.6 = (1/2)×9.8×t²</p>
+                    <p>19.6 = 4.9t² → t² = 4 → t = 2秒</p>
+                    <p>代入速度公式：v = 9.8×2 = 19.6米/秒</p>
+                    <p>所以苹果2秒后落地，落地速度为19.6米/秒。</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

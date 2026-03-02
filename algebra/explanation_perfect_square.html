@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>完全平方公式解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('完全平方公式解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">完全平方公式解析</h1>
+        </header>
+        
+        <main>
+            <a href="../algebra_formulas.html" class="back-button">返回代数公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>完全平方公式</h2>
+                    <div class="formula-display">(a ± b)² = a² ± 2ab + b²</div>
+                    
+                    <h3>核心定义与符号说明</h3>
+                    <p>完全平方公式是代数中的基本公式之一，用于二项式的平方展开或因式分解。</p>
+                    <p>其中：</p>
+                    <p>a 和 b 是任意实数或代数表达式</p>
+                    <p>a² 和 b² 分别表示 a 和 b 的平方</p>
+                    <p>2ab 是 a 和 b 乘积的两倍</p>
+                    <p>(a + b)² 表示二项式和的平方，(a - b)² 表示二项式差的平方</p>
+                    <p>± 表示符号对应关系：和的平方对应 +2ab，差的平方对应 -2ab</p>
+                    
+                    <h3>推导过程与推导逻辑</h3>
+                    <p>完全平方公式可以通过乘法分配律（FOIL法则）推导得出：</p>
+                    
+                    <p>1. 对于和的平方：</p>
+                    <p>(a + b)² = (a + b)(a + b) = a·a + a·b + b·a + b·b</p>
+                    <p>化简各项：a² + ab + ab + b² = a² + 2ab + b²</p>
+                    <p>因此：(a + b)² = a² + 2ab + b²</p>
+                    
+                    <p>2. 对于差的平方：</p>
+                    <p>(a - b)² = (a - b)(a - b) = a·a - a·b - b·a + b·b</p>
+                    <p>化简各项：a² - ab - ab + b² = a² - 2ab + b²</p>
+                    <p>因此：(a - b)² = a² - 2ab + b²</p>
+                    
+                    <h3>使用条件与边界限制</h3>
+                    <p>1. 该公式适用于任意实数 a 和 b</p>
+                    <p>2. 适用于任意代数表达式，只要它们可以表示为二项式的平方形式</p>
+                    <p>3. 注意符号对应关系：和的平方展开后是 +2ab，差的平方展开后是 -2ab</p>
+                    <p>4. 可以逆用进行因式分解：当一个二次三项式符合 a² ± 2ab + b² 的形式时，可以分解为 (a ± b)²</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>例1：展开 (2x + 3)²</p>
+                    <p>这里 a = 2x, b = 3，所以：</p>
+                    <p>(2x + 3)² = (2x)² + 2·(2x)·3 + 3² = 4x² + 12x + 9</p>
+                    
+                    <p>例2：展开 (3y - 5)²</p>
+                    <p>这里 a = 3y, b = 5，所以：</p>
+                    <p>(3y - 5)² = (3y)² - 2·(3y)·5 + 5² = 9y² - 30y + 25</p>
+                    
+                    <p>例3：因式分解 x² + 6x + 9</p>
+                    <p>观察发现这是一个完全平方：</p>
+                    <p>x² + 6x + 9 = x² + 2·x·3 + 3² = (x + 3)²</p>
+                    
+                    <p>例4：因式分解 4a² - 12ab + 9b²</p>
+                    <p>观察发现这是一个完全平方：</p>
+                    <p>4a² - 12ab + 9b² = (2a)² - 2·(2a)·(3b) + (3b)² = (2a - 3b)²</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

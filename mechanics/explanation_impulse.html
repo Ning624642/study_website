@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>冲量公式解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('冲量公式解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">冲量公式解析</h1>
+        </header>
+        
+        <main>
+            <a href="../physics_selective_1.html" class="back-button">返回物理选修一公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>冲量</h2>
+                    <div class="formula-display">I = Ft</div>
+                    
+                    <h3>公式含义</h3>
+                    <p>冲量是描述力对物体作用的时间累积效果的物理量，等于力与作用时间的乘积。</p>
+                    <p>其中：</p>
+                    <p>I 表示冲量，单位是牛·秒（N·s）</p>
+                    <p>F 表示作用在物体上的力，单位是牛顿（N）</p>
+                    <p>t 表示力的作用时间，单位是秒（s）</p>
+                    
+                    <h3>物理意义</h3>
+                    <p>冲量是矢量，其方向与力的方向相同。</p>
+                    <p>根据动量定理，物体所受合外力的冲量等于物体动量的变化量，即 I = Δp = mv - mv₀。</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>一个质量为0.5千克的足球，以10米/秒的速度向运动员飞来，运动员用脚踢球，作用时间为0.1秒，使足球以15米/秒的速度反向飞出，求运动员对足球的平均作用力。</p>
+                    <p>已知：m = 0.5 kg，v₀ = 10 m/s，v = -15 m/s（反向），t = 0.1 s</p>
+                    <p>根据动量定理：I = FΔt = m(v - v₀)</p>
+                    <p>所以 F = m(v - v₀)/Δt = 0.5×(-15 - 10)/0.1 = 0.5×(-25)/0.1 = -125牛</p>
+                    <p>负号表示力的方向与足球飞来的方向相反，所以运动员对足球的平均作用力大小为125牛。</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中物理公式解析</p>
+        </footer>
+    </div>
+</body>
+</html>

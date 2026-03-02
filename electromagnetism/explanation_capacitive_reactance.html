@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电容电抗公式解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('电容电抗公式解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">电容电抗公式解析</h1>
+        </header>
+        
+        <main>
+            <a href="../physics_selective_3.html" class="back-button">返回物理选修三公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>电容电抗</h2>
+                    <div class="formula-display">Xc = 1/(2πfC)</div>
+                    
+                    <h3>公式含义</h3>
+                    <p>电容电抗是电容器对交流电流的阻碍作用，其大小与频率和电容成反比。</p>
+                    <p>其中：</p>
+                    <p>Xc 表示电容电抗，单位是欧姆（Ω）</p>
+                    <p>π 表示圆周率，约等于3.14159</p>
+                    <p>f 表示交流电源的频率，单位是赫兹（Hz）</p>
+                    <p>C 表示电容，单位是法拉（F）</p>
+                    
+                    <h3>物理意义</h3>
+                    <p>电容电抗反映了电容器对交流电流的阻碍能力，频率越高，电容越大，阻碍作用越小。</p>
+                    <p>电容器具有“通交流，隔直流；通高频，阻低频”的特性，这是电容电抗随频率变化的结果。</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>一个电容为100微法的电容器，接在频率为50赫兹的交流电路中，求其电容电抗的大小。</p>
+                    <p>已知：C = 100 μF = 100×10⁻⁶ F，f = 50 Hz</p>
+                    <p>代入公式：Xc = 1/(2πfC) = 1/(2×3.14159×50×100×10⁻⁶) ≈ 31.83欧姆</p>
+                    <p>所以该电容器在50赫兹交流电路中的电容电抗约为31.83欧姆。</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>© 2024 Physics Formula Practice Game</p>
+        </footer>
+    </div>
+</body>
+</html>

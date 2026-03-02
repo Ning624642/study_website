@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>平方差公式解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('平方差公式解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">平方差公式解析</h1>
+        </header>
+        
+        <main>
+            <a href="../algebra_formulas.html" class="back-button">返回代数公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>平方差公式</h2>
+                    <div class="formula-display">a² - b² = (a + b)(a - b)</div>
+                    
+                    <h3>核心定义与符号说明</h3>
+                    <p>平方差公式是代数中的一个重要公式，用于因式分解两个平方数的差。</p>
+                    <p>其中：</p>
+                    <p>a 和 b 是任意实数或代数表达式</p>
+                    <p>a² 和 b² 分别表示 a 和 b 的平方</p>
+                    <p>(a + b) 和 (a - b) 是两个因式</p>
+                    
+                    <h3>推导过程与推导逻辑</h3>
+                    <p>平方差公式可以通过乘法分配律（FOIL法则）推导得出：</p>
+                    <p>考虑两个二项式 (a + b) 和 (a - b) 的乘积：</p>
+                    <p>(a + b)(a - b) = a·a - a·b + b·a - b·b</p>
+                    <p>化简中间项：-ab + ba = 0</p>
+                    <p>因此：(a + b)(a - b) = a² - b²</p>
+                    
+                    <h3>使用条件与边界限制</h3>
+                    <p>1. 该公式适用于任意实数 a 和 b</p>
+                    <p>2. 适用于任意代数表达式，只要它们可以表示为两个平方的差</p>
+                    <p>3. 不适用于平方和的情况（即 a² + b² 无法用该公式因式分解）</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>例1：因式分解 9x² - 16</p>
+                    <p>这里 a = 3x, b = 4，所以：</p>
+                    <p>9x² - 16 = (3x)² - 4² = (3x + 4)(3x - 4)</p>
+                    
+                    <p>例2：计算 2025 - 1936</p>
+                    <p>注意到 2025 = 45², 1936 = 44²，所以：</p>
+                    <p>2025 - 1936 = 45² - 44² = (45 + 44)(45 - 44) = 89 × 1 = 89</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

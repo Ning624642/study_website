@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>球体体积 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>球体体积</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">V = (4/3)πr³</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>V</strong>：球体的体积</li>
+                            <li><strong>π</strong>：圆周率，约等于3.14159</li>
+                            <li><strong>r</strong>：球体的半径</li>
+                            <li><strong>(4/3)πr³</strong>：半径的三次方乘以4/3π</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>推导方法：积分法</strong></p>
+                        <ol>
+                            <li>将球体看作由无数个半径不同的同心圆旋转而成</li>
+                            <li>在距离球心 (x) 处，取一个厚度为 (dx) 的薄圆片，其半径为 (√(r² - x²))</li>
+                            <li>该薄圆片的体积近似为：( dV ≈ π(√(r² - x²))²dx = π(r² - x²)dx )</li>
+                            <li>整个球体的体积是从 (-r) 到 (r) 的积分：( V = ∫_{-r}^{r} π(r² - x²)dx )</li>
+                            <li>计算积分：( V = π∫_{-r}^{r} (r² - x²)dx = π[ r²x - (x³/3) ]_{-r}^{r} )</li>
+                            <li>代入上下限：( V = π[ (r³ - r³/3) - (-r³ + r³/3) ] = π(4r³/3) = (4/3)πr³ )</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：所有球体（三维空间中到定点距离等于定长的所有点组成的集合）</li>
+                            <li><strong>参数限制</strong>：半径 (r) 必须为正数</li>
+                            <li><strong>单位要求</strong>：半径的单位必须一致，体积单位为长度单位的立方</li>
+                            <li><strong>特殊情况</strong>：当 (r = 0) 时，球体退化为一个点，体积为0</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

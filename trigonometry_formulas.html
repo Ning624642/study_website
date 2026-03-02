@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>三角函数公式</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>三角函数公式</h1>
+        </header>
+        
+        <main>
+            <a href="math_formulas.html" class="back-button">返回数学公式</a>
+            
+            <section class="formulas-section">
+                <!-- 左侧列 -->
+                <div class="formulas-column">
+                    <!-- 常用公式 -->
+                    <div class="common-formulas">
+                        <h3>常用公式</h3>
+                        <ul class="formula-list">
+                            <li class="formula-item" onclick="window.location.href='trigonometry/explanation_sine_squared.html'">
+                                <h3>正弦平方和余弦平方和</h3>
+                                <div class="formula-content">sin²θ + cos²θ = 1</div>
+                                <p>最基本的三角恒等式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='trigonometry/explanation_tangent.html'">
+                                <h3>正切定义</h3>
+                                <div class="formula-content">tanθ = sinθ/cosθ</div>
+                                <p>正切与正弦、余弦的关系</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='trigonometry/explanation_sine_addition.html'">
+                                <h3>正弦两角和公式</h3>
+                                <div class="formula-content">sin(A+B) = sinA cosB + cosA sinB</div>
+                                <p>两角和的正弦公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='trigonometry/explanation_cosine_addition.html'">
+                                <h3>余弦两角和公式</h3>
+                                <div class="formula-content">cos(A+B) = cosA cosB - sinA sinB</div>
+                                <p>两角和的余弦公式</p>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 基本三角函数公式 -->
+                    <h3 class="formula-category">基本三角函数</h3>
+                    <ul class="formula-list">
+                        <li class="formula-item" onclick="window.location.href='trigonometry/explanation_sine_law.html'">
+                            <h3>正弦定理</h3>
+                            <div class="formula-content">a/sinA = b/sinB = c/sinC = 2R</div>
+                            <p>三角形中各边与对角正弦的关系</p>
+                        </li>
+                        
+                        <li class="formula-item" onclick="window.location.href='trigonometry/explanation_cosine_law.html'">
+                            <h3>余弦定理</h3>
+                            <div class="formula-content">c² = a² + b² - 2ab cosC</div>
+                            <p>三角形中边与角的关系</p>
+                        </li>
+                        
+                        <li class="formula-item" onclick="window.location.href='trigonometry/explanation_cotangent.html'">
+                            <h3>余切定义</h3>
+                            <div class="formula-content">cotθ = cosθ/sinθ = 1/tanθ</div>
+                            <p>余切与正弦、余弦的关系</p>
+                        </li>
+                        
+                        <li class="formula-item" onclick="window.location.href='trigonometry/explanation_secant.html'">
+                            <h3>正割定义</h3>
+                            <div class="formula-content">secθ = 1/cosθ</div>
+                            <p>正割与余弦的关系</p>
+                        </li>
+                        
+                        <li class="formula-item" onclick="window.location.href='trigonometry/explanation_cosecant.html'">
+                            <h3>余割定义</h3>
+                            <div class="formula-content">cscθ = 1/sinθ</div>
+                            <p>余割与正弦的关系</p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 右侧列 -->
+                <div class="formulas-column">
+                    <!-- 二级结论区域 -->
+                    <div class="secondary-conclusions">
+                        <h3>二级结论</h3>
+                        
+                        <!-- 三角恒等式 -->
+                        <h3 class="formula-category">三角恒等式</h3>
+                        <ul class="formula-list">
+                            <li class="formula-item" onclick="window.location.href='trigonometry/explanation_secant_squared.html'">
+                                <h3>平方关系</h3>
+                                <div class="formula-content">1 + tan²θ = sec²θ</div>
+                                <p>正切与正割的平方关系</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='trigonometry/explanation_cosecant_squared.html'">
+                                <h3>平方关系</h3>
+                                <div class="formula-content">1 + cot²θ = csc²θ</div>
+                                <p>余切与余割的平方关系</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='trigonometry/explanation_sine_subtraction.html'">
+                                <h3>正弦两角差公式</h3>
+                                <div class="formula-content">sin(A-B) = sinA cosB - cosA sinB</div>
+                                <p>两角差的正弦公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='trigonometry/explanation_cosine_subtraction.html'">
+                                <h3>余弦两角差公式</h3>
+                                <div class="formula-content">cos(A-B) = cosA cosB + sinA sinB</div>
+                                <p>两角差的余弦公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='trigonometry/explanation_tangent_addition.html'">
+                                <h3>正切两角和公式</h3>
+                                <div class="formula-content">tan(A+B) = (tanA + tanB)/(1 - tanA tanB)</div>
+                                <p>两角和的正切公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='trigonometry/explanation_tangent_subtraction.html'">
+                                <h3>正切两角差公式</h3>
+                                <div class="formula-content">tan(A-B) = (tanA - tanB)/(1 + tanA tanB)</div>
+                                <p>两角差的正切公式</p>
+                            </li>
+                        </ul>
+                        
+                        <!-- 倍角公式 -->
+                        <h3 class="formula-category">倍角公式</h3>
+                        <ul class="formula-list">
+                            <li class="formula-item" onclick="window.location.href='trigonometry/explanation_double_angle_sine.html'">
+                                <h3>二倍角正弦</h3>
+                                <div class="formula-content">sin2θ = 2sinθ cosθ</div>
+                                <p>正弦的二倍角公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='trigonometry/explanation_double_angle_cosine.html'">
+                                <h3>二倍角余弦</h3>
+                                <div class="formula-content">cos2θ = cos²θ - sin²θ = 2cos²θ - 1 = 1 - 2sin²θ</div>
+                                <p>余弦的二倍角公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='trigonometry/explanation_double_angle_tangent.html'">
+                                <h3>二倍角正切</h3>
+                                <div class="formula-content">tan2θ = 2tanθ/(1 - tan²θ)</div>
+                                <p>正切的二倍角公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='trigonometry/explanation_half_angle_sine.html'">
+                                <h3>半角正弦</h3>
+                                <div class="formula-content">sin(θ/2) = ±√[(1 - cosθ)/2]</div>
+                                <p>正弦的半角公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='trigonometry/explanation_half_angle_cosine.html'">
+                                <h3>半角余弦</h3>
+                                <div class="formula-content">cos(θ/2) = ±√[(1 + cosθ)/2]</div>
+                                <p>余弦的半角公式</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

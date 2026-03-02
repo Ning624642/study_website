@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>向量的加法解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('向量的加法解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">向量的加法解析</h1>
+        </header>
+        
+        <main>
+            <a href="../algebra_formulas.html" class="back-button">返回代数公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>向量的加法</h2>
+                    <div class="formula-display">a + b = (x₁+x₂, y₁+y₂)</div>
+                    
+                    <h3>核心定义与符号说明</h3>
+                    <p>向量的加法是将两个或多个向量合并成一个向量的运算。</p>
+                    <p>其中：</p>
+                    <p>a = (x₁, y₁) 是第一个向量</p>
+                    <p>b = (x₂, y₂) 是第二个向量</p>
+                    <p>a + b 是两个向量的和向量</p>
+                    <p>(x₁+x₂, y₁+y₂) 是和向量的坐标表示</p>
+                    
+                    <h3>推导过程与推导逻辑</h3>
+                    <p>向量的加法可以通过平行四边形法则或三角形法则推导：</p>
+                    <p>1. **几何方法**：将两个向量首尾相接，和向量是从第一个向量的起点指向第二个向量的终点</p>
+                    <p>2. **坐标方法**：在直角坐标系中，向量的加法可以通过分量相加实现：</p>
+                    <p>   - 两个向量的x分量相加得到和向量的x分量：x₁ + x₂</p>
+                    <p>   - 两个向量的y分量相加得到和向量的y分量：y₁ + y₂</p>
+                    <p>3. 因此，和向量的坐标为：(x₁+x₂, y₁+y₂)</p>
+                    
+                    <h3>使用条件与边界限制</h3>
+                    <p>1. 适用于同维向量（二维向量只能与二维向量相加，三维向量只能与三维向量相加）</p>
+                    <p>2. 向量加法满足交换律：a + b = b + a</p>
+                    <p>3. 向量加法满足结合律：(a + b) + c = a + (b + c)</p>
+                    <p>4. 任何向量与零向量相加结果不变：a + 0 = a</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>例：已知向量a = (3, 4)和向量b = (-1, 2)，求它们的和向量</p>
+                    <p>代入公式：a + b = (3 + (-1), 4 + 2) = (2, 6)</p>
+                    <p>所以，和向量为(2, 6)。</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>功率公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>loadModules('加载页面模块', '功率公式解析');</script>
+    <div class="container">
+        <header>
+            <h1>功率公式解析</h1>
+        </header>
+        
+        <main>
+            <a href="../physics_2.html" class="back-button">返回物理必修二公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>功率</h2>
+                    <div class="formula-display">P = W/t = Fvcosθ</div>
+                    
+                    <h3>公式含义</h3>
+                    <p>功率公式描述了做功的快慢。</p>
+                    <p>其中：</p>
+                    <p>P 表示功率</p>
+                    <p>W 表示功</p>
+                    <p>t 表示做功所用的时间</p>
+                    <p>F 表示力</p>
+                    <p>v 表示物体运动的速度</p>
+                    <p>θ 表示力和速度之间的夹角</p>
+                    
+                    <h3>推导过程</h3>
+                    <p>功率的定义是单位时间内所做的功，即 P = W/t。</p>
+                    <p>对于恒力做功，W = Fscosθ，其中 s 是物体在力的方向上的位移。</p>
+                    <p>而速度 v = s/t，所以可以推导出 P = Fscosθ/t = Fvcosθ。</p>
+                    <p>当力和速度方向相同时（θ=0°，cosθ=1），公式简化为 P = Fv。</p>
+                    
+                    <h3>物理意义</h3>
+                    <p>功率是表示做功快慢的物理量，它反映了能量转化的速率。</p>
+                    <p>平均功率是一段时间内做功的平均快慢，瞬时功率是某一时刻做功的快慢。</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>一个质量为1000千克的汽车，在水平路面上以10米/秒的速度匀速行驶，所受阻力为车重的0.05倍，求发动机的功率。（g取10米/秒²）</p>
+                    <p>首先计算阻力：f = 0.05mg = 0.05×1000×10 = 500牛</p>
+                    <p>因为汽车匀速行驶，所以牵引力 F = f = 500牛</p>
+                    <p>功率 P = Fv = 500牛×10米/秒 = 5000瓦 = 5千瓦</p>
+                    <p>所以发动机的功率是5千瓦。</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数学公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

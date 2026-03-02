@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>椭圆面积 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>椭圆面积</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">S = πab</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>S</strong>：椭圆的面积</li>
+                            <li><strong>π</strong>：圆周率，约等于3.14159</li>
+                            <li><strong>a</strong>：椭圆的长半轴（长轴的一半）</li>
+                            <li><strong>b</strong>：椭圆的短半轴（短轴的一半）</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>推导方法：坐标变换法</strong></p>
+                        <ol>
+                            <li>椭圆的标准方程：( x²/a² + y²/b² = 1 )</li>
+                            <li>进行坐标变换：( x' = x, y' = (a/b)y )，将椭圆变换为圆</li>
+                            <li>变换后的圆方程：( x'² + y'² = a² )，半径为 (a)</li>
+                            <li>圆的面积为：( πa² )</li>
+                            <li>考虑坐标变换的缩放因子：y方向的缩放比例为 (a/b)，因此面积需要乘以 (b/a) 进行修正</li>
+                            <li>椭圆的面积：( S = πa² × (b/a) = πab )</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：所有椭圆（平面上到两定点距离之和为定值的所有点组成的集合）</li>
+                            <li><strong>参数限制</strong>：长半轴 (a) 和短半轴 (b) 必须为正数，且 (a ≥ b)</li>
+                            <li><strong>单位要求</strong>：(a) 和 (b) 的单位必须一致，面积单位为长度单位的平方</li>
+                            <li><strong>特殊情况</strong>：当 (a = b) 时，椭圆退化为圆，面积公式变为 (πa²)，与圆的面积公式一致</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

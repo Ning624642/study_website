@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>代数公式</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>代数公式</h1>
+        </header>
+        
+        <main>
+            <a href="math_formulas.html" class="back-button">返回数学公式</a>
+            
+            <section class="formulas-section">
+                <!-- 左侧列 -->
+                <div class="formulas-column">
+                    <!-- 常用公式 -->
+                    <div class="common-formulas">
+                        <h3>常用公式</h3>
+                        <ul class="formula-list">
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_difference_of_squares.html'">
+                                <h3>平方差公式</h3>
+                                <div class="formula-content">a² - b² = (a + b)(a - b)</div>
+                                <p>用于因式分解两个平方数的差</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_perfect_square.html'">
+                                <h3>完全平方公式</h3>
+                                <div class="formula-content">a² + 2ab + b² = (a + b)²</div>
+                                <p>二项式的平方展开</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_quadratic_formula.html'">
+                                <h3>一元二次方程求根公式</h3>
+                                <div class="formula-content">x = [-b ± √(b² - 4ac)]/(2a)</div>
+                                <p>求解一元二次方程ax² + bx + c = 0的根</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_arithmetic_sequence.html'">
+                                <h3>等差数列通项公式</h3>
+                                <div class="formula-content">aₙ = a₁ + (n - 1)d</div>
+                                <p>等差数列第n项的公式</p>
+                            </li>
+                            
+                            <!-- 向量常用公式 -->
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_vector_coordinates.html'">
+                                <h3>向量的坐标表示</h3>
+                                <div class="formula-content">a = (x₁, y₁)</div>
+                                <p>平面向量的坐标表示</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_vector_magnitude.html'">
+                                <h3>向量的模长公式</h3>
+                                <div class="formula-content">|a| = √(x₁² + y₁²)</div>
+                                <p>向量a = (x₁, y₁)的模长</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_vector_addition.html'">
+                                <h3>向量的加法</h3>
+                                <div class="formula-content">a + b = (x₁+x₂, y₁+y₂)</div>
+                                <p>向量加法的坐标运算</p>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 基本代数公式 -->
+                    <h3 class="formula-category">基本代数公式</h3>
+                    <ul class="formula-list">
+                        <li class="formula-item" onclick="window.location.href='algebra/explanation_perfect_square.html'">
+                            <h3>完全平方公式（差）</h3>
+                            <div class="formula-content">a² - 2ab + b² = (a - b)²</div>
+                            <p>二项式差的平方展开</p>
+                        </li>
+                        
+                        <li class="formula-item" onclick="window.location.href='algebra/explanation_sum_of_cubes.html'">
+                            <h3>立方和公式</h3>
+                            <div class="formula-content">a³ + b³ = (a + b)(a² - ab + b²)</div>
+                            <p>两个立方数的和的因式分解</p>
+                        </li>
+                        
+                        <li class="formula-item" onclick="window.location.href='algebra/explanation_difference_of_cubes.html'">
+                            <h3>立方差公式</h3>
+                            <div class="formula-content">a³ - b³ = (a - b)(a² + ab + b²)</div>
+                            <p>两个立方数的差的因式分解</p>
+                        </li>
+                        
+                        <li class="formula-item" onclick="window.location.href='algebra/explanation_three_term_square.html'">
+                            <h3>三项完全平方公式</h3>
+                            <div class="formula-content">a² + b² + c² + 2ab + 2ac + 2bc = (a + b + c)²</div>
+                            <p>三项式的平方展开</p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 右侧列 -->
+                <div class="formulas-column">
+                    <!-- 二级结论区域 -->
+                    <div class="secondary-conclusions">
+                        <h3>二级结论</h3>
+                        
+                        <!-- 方程公式 -->
+                        <h3 class="formula-category">方程公式</h3>
+                        <ul class="formula-list">
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_discriminant.html'">
+                                <h3>判别式公式</h3>
+                                <div class="formula-content">Δ = b² - 4ac</div>
+                                <p>判断一元二次方程根的情况</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_vietas_formula.html'">
+                                <h3>根与系数的关系</h3>
+                                <div class="formula-content">x₁ + x₂ = -b/a, x₁x₂ = c/a</div>
+                                <p>韦达定理，一元二次方程根的和与积</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_linear_equation.html'">
+                                <h3>一元一次方程解法</h3>
+                                <div class="formula-content">ax + b = 0 ⇒ x = -b/a</div>
+                                <p>一元一次方程的解</p>
+                            </li>
+                        </ul>
+                        
+                        <!-- 数列公式 -->
+                        <h3 class="formula-category">数列公式</h3>
+                        <ul class="formula-list">
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_arithmetic_sum.html'">
+                                <h3>等差数列求和公式</h3>
+                                <div class="formula-content">Sₙ = n(a₁ + aₙ)/2 = na₁ + n(n-1)d/2</div>
+                                <p>等差数列前n项和的公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_geometric_sequence.html'">
+                                <h3>等比数列通项公式</h3>
+                                <div class="formula-content">aₙ = a₁qⁿ⁻¹</div>
+                                <p>等比数列第n项的公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_geometric_sum.html'">
+                                <h3>等比数列求和公式</h3>
+                                <div class="formula-content">Sₙ = a₁(1 - qⁿ)/(1 - q) (q ≠ 1)</div>
+                                <p>等比数列前n项和的公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_infinite_geometric_sum.html'">
+                                <h3>等比数列求和公式（无穷）</h3>
+                                <div class="formula-content">S = a₁/(1 - q) (|q| < 1)</div>
+                                <p>无穷等比数列的和</p>
+                            </li>
+                        </ul>
+                        
+                        <!-- 向量公式 -->
+                        <h3 class="formula-category">向量公式</h3>
+                        <ul class="formula-list">
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_vector_subtraction.html'">
+                                <h3>向量的减法</h3>
+                                <div class="formula-content">a - b = (x₁-x₂, y₁-y₂)</div>
+                                <p>向量减法的坐标运算</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_vector_scalar_multiply.html'">
+                                <h3>向量的数乘</h3>
+                                <div class="formula-content">ka = (kx₁, ky₁)</div>
+                                <p>实数k与向量a的数乘</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_vector_dot_product.html'">
+                                <h3>向量的点积（数量积）</h3>
+                                <div class="formula-content">a·b = x₁x₂ + y₁y₂</div>
+                                <p>向量点积的坐标运算</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_vector_dot_product_geometric.html'">
+                                <h3>向量点积的几何意义</h3>
+                                <div class="formula-content">a·b = |a||b|cosθ</div>
+                                <p>θ为向量a和b的夹角</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_vector_perpendicular.html'">
+                                <h3>向量垂直的条件</h3>
+                                <div class="formula-content">a⊥b ⇨ a·b = 0</div>
+                                <p>向量垂直的充要条件</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_vector_parallel.html'">
+                                <h3>向量平行的条件</h3>
+                                <div class="formula-content">a∥b ⇨ x₁y₂ - x₂y₁ = 0</div>
+                                <p>向量平行的充要条件</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='algebra/explanation_vector_angle.html'">
+                                <h3>向量夹角公式</h3>
+                                <div class="formula-content">cosθ = (a·b)/(|a||b|)</div>
+                                <p>计算向量a和b的夹角</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

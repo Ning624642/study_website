@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>匀变速直线运动位移公式解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('匀变速直线运动位移公式解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">匀变速直线运动位移公式解析</h1>
+        </header>
+        
+        <main>
+            <a href="../physics_1.html" class="back-button">返回物理必修一公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>匀变速直线运动位移公式</h2>
+                    <div class="formula-display">x = v₀t + (1/2)at²</div>
+                    
+                    <h3>公式含义</h3>
+                    <p>匀变速直线运动位移公式描述了物体在匀变速直线运动中，位移与初速度、加速度和时间的关系。</p>
+                    <p>其中：</p>
+                    <p>x 表示物体的位移</p>
+                    <p>v₀ 表示物体的初速度</p>
+                    <p>a 表示物体的加速度</p>
+                    <p>t 表示物体运动的时间</p>
+                    
+                    <h3>推导过程</h3>
+                    <p>对于匀变速直线运动，物体的速度随时间均匀变化，平均速度 v̄ = (v₀ + v)/2</p>
+                    <p>而末速度 v = v₀ + at</p>
+                    <p>所以平均速度 v̄ = (v₀ + v₀ + at)/2 = v₀ + (1/2)at</p>
+                    <p>位移 x = v̄t = [v₀ + (1/2)at]t = v₀t + (1/2)at²</p>
+                    
+                    <h3>物理意义</h3>
+                    <p>该公式适用于匀变速直线运动（包括匀加速和匀减速直线运动）。</p>
+                    <p>当加速度 a 为正时，物体做匀加速直线运动；当加速度 a 为负时，物体做匀减速直线运动。</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>一辆汽车以10米/秒的初速度行驶，遇到红灯后开始刹车，加速度为-2米/秒²，求刹车后3秒内汽车的位移。</p>
+                    <p>已知：v₀ = 10 m/s，a = -2 m/s²，t = 3 s</p>
+                    <p>代入公式：x = v₀t + (1/2)at² = 10×3 + (1/2)×(-2)×3²</p>
+                    <p>计算：x = 30 + (-1)×9 = 30 - 9 = 21米</p>
+                    <p>所以刹车后3秒内汽车的位移是21米。</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中物理公式解析</p>
+        </footer>
+    </div>
+</body>
+</html>

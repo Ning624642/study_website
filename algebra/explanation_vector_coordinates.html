@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>向量的坐标表示解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('向量的坐标表示解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">向量的坐标表示解析</h1>
+        </header>
+        
+        <main>
+            <a href="../algebra_formulas.html" class="back-button">返回代数公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>向量的坐标表示</h2>
+                    <div class="formula-display">a = (x₁, y₁)</div>
+                    
+                    <h3>核心定义与符号说明</h3>
+                    <p>向量的坐标表示是将几何向量用有序数对来表示的方法，便于进行向量的运算。</p>
+                    <p>其中：</p>
+                    <p>a 表示一个二维平面向量</p>
+                    <p>(x₁, y₁) 是向量的坐标表示</p>
+                    <p>x₁ 是向量在x轴上的分量（横坐标）</p>
+                    <p>y₁ 是向量在y轴上的分量（纵坐标）</p>
+                    
+                    <h3>推导过程与推导逻辑</h3>
+                    <p>在平面直角坐标系中，任何一个向量都可以分解为沿x轴和y轴方向的两个分向量：</p>
+                    <p>1. 从向量的起点到终点作平行于坐标轴的直线，形成一个直角三角形</p>
+                    <p>2. 这个直角三角形的两条直角边分别是向量在x轴和y轴上的投影</p>
+                    <p>3. 这两个投影的长度就是向量的x分量和y分量</p>
+                    <p>4. 分量的正负由向量与坐标轴的夹角决定：与坐标轴同向为正，反向为负</p>
+                    <p>因此，向量可以表示为有序数对 (x₁, y₁)</p>
+                    
+                    <h3>使用条件与边界限制</h3>
+                    <p>1. 适用于二维平面向量（三维空间向量需要三个分量）</p>
+                    <p>2. 必须在直角坐标系中使用</p>
+                    <p>3. 坐标分量可以是任意实数（正数、负数或零）</p>
+                    <p>4. 向量的坐标与坐标系的选择有关，不同坐标系下同一向量的坐标不同</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>例：在平面直角坐标系中，向量从原点(0,0)指向点(3,4)，则该向量的坐标表示为：</p>
+                    <p>a = (3, 4)</p>
+                    <p>其中，x分量为3（沿x轴正方向），y分量为4（沿y轴正方向）。</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>椭圆标准方程 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>椭圆标准方程</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">x²/a² + y²/b² = 1 (a > b > 0)</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>(x, y)</strong>：椭圆上任意一点的坐标</li>
+                            <li><strong>a</strong>：椭圆的长半轴（长轴的一半）</li>
+                            <li><strong>b</strong>：椭圆的短半轴（短轴的一半）</li>
+                            <li><strong>a > b > 0</strong>：长半轴大于短半轴的条件</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>定义推导</strong></p>
+                        <p>椭圆的定义是：平面上到两个定点（焦点）的距离之和为常数的所有点组成的图形。</p>
+                        
+                        <ol>
+                            <li>设两个焦点分别为 (F₁(-c, 0)) 和 (F₂(c, 0))，距离之和为 (2a)</li>
+                            <li>设椭圆上任意一点为 (P(x, y))</li>
+                            <li>根据定义，|PF₁| + |PF₂| = 2a</li>
+                            <li>使用两点间距离公式：√[(x + c)² + y²] + √[(x - c)² + y²] = 2a</li>
+                            <li>移项并平方：√[(x + c)² + y²] = 2a - √[(x - c)² + y²]</li>
+                            <li>两边平方：(x + c)² + y² = 4a² - 4a√[(x - c)² + y²] + (x - c)² + y²</li>
+                            <li>化简：4cx = 4a² - 4a√[(x - c)² + y²]</li>
+                            <li>整理：a√[(x - c)² + y²] = a² - cx</li>
+                            <li>再次平方：a²[(x - c)² + y²] = a⁴ - 2a²cx + c²x²</li>
+                            <li>展开并整理：(a² - c²)x² + a²y² = a²(a² - c²)</li>
+                            <li>令 b² = a² - c²，得到标准方程：x²/a² + y²/b² = 1</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：平面直角坐标系中，焦点在x轴上的椭圆</li>
+                            <li><strong>参数限制</strong>：a > b > 0，c = √(a² - b²)</li>
+                            <li><strong>特殊情况</strong>：当a = b时，椭圆退化为圆，方程变为x²/a² + y²/a² = 1，即x² + y² = a²</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

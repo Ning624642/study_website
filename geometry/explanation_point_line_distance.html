@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>点到直线距离公式 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>点到直线距离公式</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">d = |Ax₀ + By₀ + C|/√(A² + B²)</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>d</strong>：点到直线的距离</li>
+                            <li><strong>(x₀, y₀)</strong>：已知点的坐标</li>
+                            <li><strong>Ax + By + C = 0</strong>：直线的一般式方程</li>
+                            <li><strong>A, B, C</strong>：直线方程的系数，其中A和B不同时为0</li>
+                            <li><strong>| |</strong>：绝对值符号</li>
+                            <li><strong>√</strong>：平方根符号</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>推导方法：向量法</strong></p>
+                        <ol>
+                            <li>直线的一般式方程为：( Ax + By + C = 0 )</li>
+                            <li>直线的法向量为：( n = (A, B) )</li>
+                            <li>在直线上取任意一点 (P(x₁, y₁))，则有 ( Ax₁ + By₁ + C = 0 )</li>
+                            <li>向量 (\overrightarrow{PP₀} = (x₀ - x₁, y₀ - y₁))</li>
+                            <li>点到直线的距离等于向量 (\overrightarrow{PP₀}) 在法向量 (n) 上的投影长度</li>
+                            <li>投影长度公式：( d = |\overrightarrow{PP₀} · n| / |n| )</li>
+                            <li>计算点积：( \overrightarrow{PP₀} · n = A(x₀ - x₁) + B(y₀ - y₁) = Ax₀ + By₀ - (Ax₁ + By₁) )</li>
+                            <li>由于 ( Ax₁ + By₁ = -C )，代入得：( \overrightarrow{PP₀} · n = Ax₀ + By₀ + C )</li>
+                            <li>法向量的模长：( |n| = √(A² + B²) )</li>
+                            <li>因此，点到直线的距离：( d = |Ax₀ + By₀ + C| / √(A² + B²) )</li>
+                        </ol>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：平面直角坐标系中的任意点和任意直线</li>
+                            <li><strong>参数限制</strong>：
+                                <ul>
+                                    <li>直线方程必须是一般式 (Ax + By + C = 0)</li>
+                                    <li>A和B不能同时为0（否则不是直线）</li>
+                                    <li>点的坐标 (x₀, y₀) 可以是任意实数</li>
+                                </ul>
+                            </li>
+                            <li><strong>单位要求</strong>：点的坐标和直线方程的系数必须使用相同的坐标系统和单位</li>
+                            <li><strong>特殊情况</strong>：
+                                <ul>
+                                    <li>当 (Ax₀ + By₀ + C = 0) 时，点在直线上，距离为0</li>
+                                    <li>当直线平行于x轴 (A=0, B≠0)，公式简化为 (d = |By₀ + C|/|B| = |y₀ + C/B|)</li>
+                                    <li>当直线平行于y轴 (B=0, A≠0)，公式简化为 (d = |Ax₀ + C|/|A| = |x₀ + C/A|)</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

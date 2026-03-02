@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>等比数列求和公式解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('等比数列求和公式解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">等比数列求和公式解析</h1>
+        </header>
+        
+        <main>
+            <a href="../algebra_formulas.html" class="back-button">返回代数公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>等比数列求和公式</h2>
+                    <div class="formula-display">Sₙ = a₁(1 - qⁿ)/(1 - q) (q ≠ 1)</div>
+                    
+                    <h3>核心定义与符号说明</h3>
+                    <p>等比数列求和公式用于计算等比数列前n项的和。</p>
+                    <p>其中：</p>
+                    <p>Sₙ 表示前n项和</p>
+                    <p>a₁ 表示首项</p>
+                    <p>q 表示公比（q ≠ 1）</p>
+                    <p>n 表示项数</p>
+                    
+                    <h3>推导过程与推导逻辑</h3>
+                    <p>等比数列求和公式可以通过错位相减法推导得出：</p>
+                    <p>设等比数列前n项和为 Sₙ = a₁ + a₁q + a₁q² + ... + a₁qⁿ⁻¹</p>
+                    <p>两边同时乘以公比 q：qSₙ = a₁q + a₁q² + ... + a₁qⁿ⁻¹ + a₁qⁿ</p>
+                    <p>用原式减去 qSₙ：Sₙ - qSₙ = a₁ - a₁qⁿ</p>
+                    <p>提取公因式：Sₙ(1 - q) = a₁(1 - qⁿ)</p>
+                    <p>两边同时除以 (1 - q)（q ≠ 1）：Sₙ = a₁(1 - qⁿ)/(1 - q)</p>
+                    
+                    <h3>使用条件与边界限制</h3>
+                    <p>1. 仅适用于等比数列</p>
+                    <p>2. 公比 q ≠ 1（当 q = 1 时，Sₙ = na₁）</p>
+                    <p>3. n 必须是正整数</p>
+                    <p>4. 当 q = 0 时，数列退化为 a₁, 0, 0, ...，此时公式不适用</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>例：求等比数列 2, 4, 8, 16 的前4项和</p>
+                    <p>这里 a₁ = 2，q = 2，n = 4</p>
+                    <p>使用公式：S₄ = 2(1 - 2⁴)/(1 - 2) = 2(1 - 16)/(-1) = 2×(-15)/(-1) = 30</p>
+                    <p>验证：2 + 4 + 8 + 16 = 30，正确</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

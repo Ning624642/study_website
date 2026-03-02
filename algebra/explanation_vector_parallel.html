@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>向量平行条件解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('向量平行条件解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">向量平行条件解析</h1>
+        </header>
+        
+        <main>
+            <a href="../algebra_formulas.html" class="back-button">返回代数公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>向量平行条件</h2>
+                    <div class="formula-display">a ∥ b ⇨ a = λb</div>
+                    <div class="formula-display">a ∥ b ⇨ x₁y₂ - x₂y₁ = 0</div>
+                    
+                    <h3>核心定义与符号说明</h3>
+                    <p>向量平行条件是判断两个向量是否平行的重要依据。</p>
+                    <p>其中：</p>
+                    <p>a ∥ b 表示向量a和向量b平行</p>
+                    <p>a = λb 表示向量a是向量b的λ倍（λ为实数）</p>
+                    <p>x₁y₂ - x₂y₁ = 0 是向量平行的坐标条件（叉积为0）</p>
+                    <p>a = (x₁, y₁) 和 b = (x₂, y₂) 分别是两个向量的坐标表示</p>
+                    <p>λ 是一个非零实数（当a和b都是非零向量时）</p>
+                    
+                    <h3>推导过程与推导逻辑</h3>
+                    <p>向量平行条件可以通过向量的线性关系推导得出：</p>
+                    <p>1. 几何意义：如果两个向量平行，那么其中一个向量可以表示为另一个向量的实数倍</p>
+                    <p>2. 坐标表示：若a = λb，则(x₁, y₁) = λ(x₂, y₂) = (λx₂, λy₂)</p>
+                    <p>3. 由此得到：x₁ = λx₂，y₁ = λy₂</p>
+                    <p>4. 消去λ，得到：x₁y₂ = x₂y₁，即x₁y₂ - x₂y₁ = 0</p>
+                    <p>这个条件称为向量平行的坐标判据，也可以理解为二维向量的叉积为零</p>
+                    
+                    <h3>使用条件与边界限制</h3>
+                    <p>1. 适用于同维向量（二维向量只能与二维向量判断平行）</p>
+                    <p>2. 零向量与任何向量都平行</p>
+                    <p>3. 当两个非零向量平行时，存在唯一的非零实数λ使得a = λb</p>
+                    <p>4. 当b = (0, 0)时，条件x₁y₂ - x₂y₁ = 0总是成立</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>例：判断向量a = (2, 4) 和向量b = (1, 2) 是否平行</p>
+                    <p>使用坐标条件：x₁y₂ - x₂y₁ = 2×2 - 1×4 = 4 - 4 = 0</p>
+                    <p>因为结果为0，所以向量a和向量b平行</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

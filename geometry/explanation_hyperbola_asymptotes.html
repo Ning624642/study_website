@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>双曲线的渐近线 - 几何公式解析</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>双曲线的渐近线</h1>
+        </header>
+        
+        <main>
+            <a href="../geometry_formulas.html" class="back-button">返回几何公式</a>
+            
+            <div class="explanation-card">
+                <!-- 核心定义与符号说明 -->
+                <section class="explanation-section">
+                    <h2>核心定义与符号说明</h2>
+                    <div class="formula-display">
+                        <span class="formula">y = ±(b/a)x</span>
+                    </div>
+                    <div class="symbol-explanation">
+                        <ul>
+                            <li><strong>y</strong>：双曲线上点的纵坐标</li>
+                            <li><strong>x</strong>：双曲线上点的横坐标</li>
+                            <li><strong>a</strong>：双曲线的实半轴（实轴的一半）</li>
+                            <li><strong>b</strong>：双曲线的虚半轴（虚轴的一半）</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- 推导过程与推导逻辑 -->
+                <section class="explanation-section">
+                    <h2>推导过程与推导逻辑</h2>
+                    <div class="derivation-process">
+                        <p><strong>代数推导</strong></p>
+                        <p>双曲线的渐近线是指当曲线上的点无限远离原点时，曲线趋近于的直线。</p>
+                        
+                        <ol>
+                            <li>考虑双曲线的标准方程：x²/a² - y²/b² = 1</li>
+                            <li>当x和y的绝对值很大时，1可以忽略不计，方程近似为：x²/a² ≈ y²/b²</li>
+                            <li>两边开平方，得到：x/a ≈ ±y/b</li>
+                            <li>整理可得渐近线方程：y ≈ ±(b/a)x</li>
+                        </ol>
+                        
+                        <p><strong>几何意义</strong></p>
+                        <p>渐近线是双曲线的"渐近边界"，曲线永远不会与渐近线相交，但会无限接近它们。</p>
+                    </div>
+                </section>
+                
+                <!-- 使用条件与边界限制 -->
+                <section class="explanation-section">
+                    <h2>使用条件与边界限制</h2>
+                    <div class="conditions">
+                        <ul>
+                            <li><strong>适用范围</strong>：焦点在x轴上的标准双曲线</li>
+                            <li><strong>参数限制</strong>：a > 0，b > 0</li>
+                            <li><strong>其他情况</strong>：对于焦点在y轴上的双曲线，渐近线方程为y = ±(a/b)x</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

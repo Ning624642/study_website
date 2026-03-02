@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>向量夹角公式解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('向量夹角公式解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">向量夹角公式解析</h1>
+        </header>
+        
+        <main>
+            <a href="../algebra_formulas.html" class="back-button">返回代数公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>向量夹角公式</h2>
+                    <div class="formula-display">cosθ = (a·b)/(|a||b|)</div>
+                    
+                    <h3>核心定义与符号说明</h3>
+                    <p>向量夹角公式用于计算两个非零向量之间的夹角。</p>
+                    <p>其中：</p>
+                    <p>θ 是向量a和向量b之间的夹角（0 ≤ θ ≤ π）</p>
+                    <p>cosθ 是夹角的余弦值</p>
+                    <p>a·b 是向量a和向量b的点积（数量积）</p>
+                    <p>|a| 是向量a的模长（长度）</p>
+                    <p>|b| 是向量b的模长（长度）</p>
+                    <p>a = (x₁, y₁) 和 b = (x₂, y₂) 分别是两个向量的坐标表示</p>
+                    
+                    <h3>推导过程与推导逻辑</h3>
+                    <p>向量夹角公式可以通过向量点积的几何意义推导得出：</p>
+                    <p>根据向量点积的几何定义：a·b = |a||b|cosθ</p>
+                    <p>将等式两边同时除以|a||b|，得到：cosθ = (a·b)/(|a||b|)</p>
+                    <p>结合向量点积的坐标公式和向量模长的坐标公式，也可以用坐标表示：</p>
+                    <p>cosθ = (x₁x₂ + y₁y₂)/(√(x₁² + y₁²)√(x₂² + y₂²))</p>
+                    <p>这个公式将向量的夹角计算转化为坐标运算，方便实际应用。</p>
+                    
+                    <h3>使用条件与边界限制</h3>
+                    <p>1. 适用于同维向量（二维向量只能与二维向量计算夹角）</p>
+                    <p>2. 仅适用于非零向量（零向量没有确定的方向）</p>
+                    <p>3. 夹角θ的范围为0 ≤ θ ≤ π</p>
+                    <p>4. 当cosθ = 1时，θ = 0°，向量同向</p>
+                    <p>5. 当cosθ = -1时，θ = 180°，向量反向</p>
+                    <p>6. 当cosθ = 0时，θ = 90°，向量垂直</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>例：求向量a = (3, 4) 和向量b = (4, 3) 之间的夹角</p>
+                    <p>计算点积：a·b = 3×4 + 4×3 = 12 + 12 = 24</p>
+                    <p>计算模长：|a| = √(3² + 4²) = 5，|b| = √(4² + 3²) = 5</p>
+                    <p>计算夹角余弦：cosθ = 24/(5×5) = 24/25 = 0.96</p>
+                    <p>因此，θ = arccos(0.96) ≈ 15.8°</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

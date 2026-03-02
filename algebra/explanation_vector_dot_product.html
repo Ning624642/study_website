@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>向量的点积解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('向量的点积解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">向量的点积解析</h1>
+        </header>
+        
+        <main>
+            <a href="../algebra_formulas.html" class="back-button">返回代数公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>向量的点积（数量积）</h2>
+                    <div class="formula-display">a·b = x₁x₂ + y₁y₂</div>
+                    
+                    <h3>核心定义与符号说明</h3>
+                    <p>向量的点积（数量积）是两个向量之间的一种运算，结果是一个标量。</p>
+                    <p>其中：</p>
+                    <p>a = (x₁, y₁) 是第一个向量的坐标表示</p>
+                    <p>b = (x₂, y₂) 是第二个向量的坐标表示</p>
+                    <p>a·b 表示向量a和向量b的点积</p>
+                    <p>x₁x₂ + y₁y₂ 是点积的坐标计算公式</p>
+                    
+                    <h3>推导过程与推导逻辑</h3>
+                    <p>向量的点积可以通过向量的坐标表示推导得出：</p>
+                    <p>根据向量点积的几何定义：a·b = |a||b|cosθ，其中θ是两个向量的夹角</p>
+                    <p>在直角坐标系中，向量a和向量b的坐标分别为(x₁, y₁)和(x₂, y₂)</p>
+                    <p>根据余弦定理：|a - b|² = |a|² + |b|² - 2|a||b|cosθ</p>
+                    <p>展开左边：|a - b|² = (x₁ - x₂)² + (y₁ - y₂)² = x₁² - 2x₁x₂ + x₂² + y₁² - 2y₁y₂ + y₂²</p>
+                    <p>右边：|a|² + |b|² - 2|a||b|cosθ = (x₁² + y₁²) + (x₂² + y₂²) - 2|a||b|cosθ</p>
+                    <p>令两边相等，化简后得到：|a||b|cosθ = x₁x₂ + y₁y₂</p>
+                    <p>因此，a·b = x₁x₂ + y₁y₂</p>
+                    
+                    <h3>使用条件与边界限制</h3>
+                    <p>1. 适用于同维向量（二维向量只能与二维向量做点积）</p>
+                    <p>2. 点积满足交换律：a·b = b·a</p>
+                    <p>3. 点积满足分配律：a·(b + c) = a·b + a·c</p>
+                    <p>4. 点积满足结合律：(ka)·b = k(a·b) = a·(kb)，其中k是实数</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>例：已知向量a = (3, 4)，向量b = (5, -12)，求a·b</p>
+                    <p>使用公式：a·b = x₁x₂ + y₁y₂ = 3×5 + 4×(-12) = 15 - 48 = -33</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>立方差公式解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('立方差公式解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">立方差公式解析</h1>
+        </header>
+        
+        <main>
+            <a href="../algebra_formulas.html" class="back-button">返回代数公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>立方差公式</h2>
+                    <div class="formula-display">a³ - b³ = (a - b)(a² + ab + b²)</div>
+                    
+                    <h3>核心定义与符号说明</h3>
+                    <p>立方差公式是代数中的重要公式，用于因式分解两个立方数的差。</p>
+                    <p>其中：</p>
+                    <p>a 和 b 是任意实数或代数表达式</p>
+                    <p>a³ 和 b³ 分别表示 a 和 b 的立方</p>
+                    <p>(a - b) 是一个因式</p>
+                    <p>(a² + ab + b²) 是另一个因式</p>
+                    
+                    <h3>推导过程与推导逻辑</h3>
+                    <p>立方差公式可以通过乘法分配律推导得出：</p>
+                    <p>考虑两个因式 (a - b) 和 (a² + ab + b²) 的乘积：</p>
+                    <p>(a - b)(a² + ab + b²) = a·a² + a·ab + a·b² - b·a² - b·ab - b·b²</p>
+                    <p>化简各项：</p>
+                    <p>= a³ + a²b + ab² - a²b - ab² - b³</p>
+                    <p>中间项相互抵消：a²b - a²b = 0，ab² - ab² = 0</p>
+                    <p>因此：(a - b)(a² + ab + b²) = a³ - b³</p>
+                    
+                    <h3>使用条件与边界限制</h3>
+                    <p>1. 适用于任意实数或代数表达式的立方差</p>
+                    <p>2. 第二个因式 (a² + ab + b²) 在实数范围内不能进一步因式分解</p>
+                    <p>3. 注意与平方差公式的区别：a² - b² = (a + b)(a - b)</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>例：因式分解 64x³ - 1</p>
+                    <p>观察到 64x³ = (4x)³，1 = 1³，所以：</p>
+                    <p>64x³ - 1 = (4x)³ - 1³ = (4x - 1)[(4x)² + (4x)(1) + 1²]</p>
+                    <p>化简：= (4x - 1)(16x² + 4x + 1)</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

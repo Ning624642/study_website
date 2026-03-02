@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>向量的模长公式解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('向量的模长公式解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">向量的模长公式解析</h1>
+        </header>
+        
+        <main>
+            <a href="../algebra_formulas.html" class="back-button">返回代数公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>向量的模长公式</h2>
+                    <div class="formula-display">|a| = √(x₁² + y₁²)</div>
+                    
+                    <h3>核心定义与符号说明</h3>
+                    <p>向量的模长是指向量的长度或大小，是一个非负实数。</p>
+                    <p>其中：</p>
+                    <p>|a| 表示向量a的模长（也记作||a||）</p>
+                    <p>a = (x₁, y₁) 是向量的坐标表示</p>
+                    <p>x₁ 是向量在x轴上的分量</p>
+                    <p>y₁ 是向量在y轴上的分量</p>
+                    <p>√ 表示平方根运算</p>
+                    
+                    <h3>推导过程与推导逻辑</h3>
+                    <p>向量的模长公式可以通过勾股定理推导得出：</p>
+                    <p>1. 在平面直角坐标系中，向量a = (x₁, y₁) 可以看作从原点到点(x₁, y₁)的有向线段</p>
+                    <p>2. 这个有向线段的长度就是向量的模长</p>
+                    <p>3. 根据勾股定理，直角三角形的斜边长度等于两直角边长度的平方和的平方根</p>
+                    <p>4. 这里，两直角边的长度分别是|x₁|和|y₁|</p>
+                    <p>5. 因此：|a| = √(x₁² + y₁²)</p>
+                    
+                    <h3>使用条件与边界限制</h3>
+                    <p>1. 适用于二维平面向量的模长计算</p>
+                    <p>2. 必须已知向量的坐标表示</p>
+                    <p>3. 模长总是非负实数：|a| ≥ 0</p>
+                    <p>4. 当且仅当向量为零向量时，模长为0</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>例：计算向量a = (3, 4)的模长</p>
+                    <p>代入公式：|a| = √(3² + 4²) = √(9 + 16) = √25 = 5</p>
+                    <p>所以，向量a的模长为5。</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

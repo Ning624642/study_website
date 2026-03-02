@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>向量的数乘解析</title>
+    <!-- 直接添加样式表引用，确保样式能加载 -->
+    <link rel="stylesheet" href="../styles.css">
+    <script src="../modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('向量的数乘解析');
+    </script>
+    
+    <div class="container">
+        <header>
+            <h1 id="page-title">向量的数乘解析</h1>
+        </header>
+        
+        <main>
+            <a href="../algebra_formulas.html" class="back-button">返回代数公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>向量的数乘</h2>
+                    <div class="formula-display">ka = (kx₁, ky₁)</div>
+                    
+                    <h3>核心定义与符号说明</h3>
+                    <p>向量的数乘是将向量与实数相乘的运算，用于改变向量的大小和方向。</p>
+                    <p>其中：</p>
+                    <p>k 是实数（标量）</p>
+                    <p>a = (x₁, y₁) 是向量</p>
+                    <p>ka 是数乘结果向量</p>
+                    <p>(kx₁, ky₁) 是数乘结果向量的坐标表示</p>
+                    
+                    <h3>推导过程与推导逻辑</h3>
+                    <p>向量的数乘定义：实数k与向量a的乘积ka是一个向量，其长度为|k||a|，方向当k>0时与a相同，当k<0时与a相反</p>
+                    <p>在直角坐标系中，向量a的坐标为(x₁, y₁)，其长度为|a| = √(x₁² + y₁²)</p>
+                    <p>数乘后向量ka的长度为|k||a| = |k|√(x₁² + y₁²) = √(k²x₁² + k²y₁²) = √((kx₁)² + (ky₁)²)</p>
+                    <p>因此，ka的坐标为(kx₁, ky₁)</p>
+                    
+                    <h3>使用条件与边界限制</h3>
+                    <p>1. k 可以是任意实数（正、负或零）</p>
+                    <p>2. 当 k = 0 时，ka 是零向量</p>
+                    <p>3. 满足数乘分配律：k(a + b) = ka + kb，(k + m)a = ka + ma</p>
+                    <p>4. 满足结合律：k(ma) = (km)a</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>例：已知向量a = (3, 4)，求 2a 和 -3a</p>
+                    <p>2a = 2×(3, 4) = (2×3, 2×4) = (6, 8)</p>
+                    <p>-3a = -3×(3, 4) = (-3×3, -3×4) = (-9, -12)</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>

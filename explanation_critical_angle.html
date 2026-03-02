@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>临界角公式解析</title>
+    <script src="modules/loadModules.js"></script>
+</head>
+<body>
+    <script>
+        // 加载页面模块
+        loadModules('临界角公式解析');
+    </script>
+        
+        <main>
+            <a href="physics_selective_1.html" class="back-button">返回物理选修一公式</a>
+            
+            <section class="explanation-section">
+                <div class="explanation-card">
+                    <h2>临界角</h2>
+                    <div class="formula-display">sinC = 1/n</div>
+                    
+                    <h3>公式含义</h3>
+                    <p>临界角是光从光密介质射向光疏介质时，刚好发生全反射的入射角。</p>
+                    <p>其中：</p>
+                    <p>C 表示临界角</p>
+                    <p>n 表示光密介质相对于光疏介质的相对折射率</p>
+                    <p>（如果光疏介质是空气，n 就是光密介质的绝对折射率）</p>
+                    
+                    <h3>推导过程</h3>
+                    <p>根据折射定律，n₁sinθ₁ = n₂sinθ₂</p>
+                    <p>当光从光密介质（n₁>n₂）射向光疏介质时，折射角θ₂大于入射角θ₁</p>
+                    <p>当折射角θ₂=90°时，入射角θ₁就是临界角C</p>
+                    <p>代入折射定律：n₁sinC = n₂sin90° = n₂×1</p>
+                    <p>如果光疏介质是空气（n₂≈1），则 sinC = 1/n₁ = 1/n</p>
+                    
+                    <h3>物理意义</h3>
+                    <p>临界角公式解释了全反射现象的条件，当入射角大于或等于临界角时，光会在两种介质的界面上发生全反射，而不会折射进入光疏介质。</p>
+                    <p>全反射现象在光纤通信、光学仪器等领域有重要应用。</p>
+                    
+                    <h3>应用实例</h3>
+                    <p>光从水（n=1.33）射向空气，求临界角。</p>
+                    <p>代入公式：sinC = 1/n = 1/1.33 ≈ 0.7519</p>
+                    <p>C ≈ arcsin(0.7519) ≈ 48.75°</p>
+                    <p>所以水的临界角约为48.75°。当入射角大于或等于这个角度时，光会在水和空气的界面上发生全反射。</p>
+                </div>
+            </section>
+        </main>
+</body>
+</html>

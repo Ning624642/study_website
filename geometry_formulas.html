@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>几何公式</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>几何公式</h1>
+        </header>
+        
+        <main>
+            <a href="math_formulas.html" class="back-button">返回数学公式</a>
+            
+            <section class="formulas-section">
+                <!-- 左侧列 -->
+                <div class="formulas-column">
+                    <!-- 常用公式 -->
+                    <div class="common-formulas">
+                        <h3>常用公式</h3>
+                        <ul class="formula-list">
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_pythagorean.html'">
+                                <h3>勾股定理</h3>
+                                <div class="formula-content">a² + b² = c²</div>
+                                <p>直角三角形两直角边的平方和等于斜边的平方</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_triangle_area_sine.html'">
+                                <h3>三角形面积</h3>
+                                <div class="formula-content">S = (1/2)ab sinC</div>
+                                <p>已知两边及其夹角的三角形面积</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_circle_circumference.html'">
+                                <h3>圆的周长</h3>
+                                <div class="formula-content">C = 2πr</div>
+                                <p>圆的周长公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_circle_area.html'">
+                                <h3>圆的面积</h3>
+                                <div class="formula-content">S = πr²</div>
+                                <p>圆的面积公式</p>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 平面几何公式 -->
+                    <h3 class="formula-category">平面几何</h3>
+                    <ul class="formula-list">
+                        <li class="formula-item" onclick="window.location.href='geometry/explanation_triangle_area_base.html'">
+                            <h3>三角形面积（底乘高）</h3>
+                            <div class="formula-content">S = (1/2)ah</div>
+                            <p>已知底和高的三角形面积</p>
+                        </li>
+                        
+                        <li class="formula-item" onclick="window.location.href='geometry/explanation_rectangle_area.html'">
+                            <h3>矩形面积</h3>
+                            <div class="formula-content">S = ab</div>
+                            <p>矩形的面积公式</p>
+                        </li>
+                        
+                        <li class="formula-item" onclick="window.location.href='geometry/explanation_square_area.html'">
+                            <h3>正方形面积</h3>
+                            <div class="formula-content">S = a²</div>
+                            <p>正方形的面积公式</p>
+                        </li>
+                        
+                        <li class="formula-item" onclick="window.location.href='geometry/explanation_parallelogram_area.html'">
+                            <h3>平行四边形面积</h3>
+                            <div class="formula-content">S = ah</div>
+                            <p>平行四边形的面积公式</p>
+                        </li>
+                        
+                        <li class="formula-item" onclick="window.location.href='geometry/explanation_trapezoid_area.html'">
+                            <h3>梯形面积</h3>
+                            <div class="formula-content">S = (1/2)(a + b)h</div>
+                            <p>梯形的面积公式</p>
+                        </li>
+                        
+                        <li class="formula-item" onclick="window.location.href='geometry/explanation_sector_area.html'">
+                            <h3>扇形面积</h3>
+                            <div class="formula-content">S = (1/2)r²θ</div>
+                            <p>圆心角为θ（弧度）的扇形面积</p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- 右侧列 -->
+                <div class="formulas-column">
+                    <!-- 二级结论区域 -->
+                    <div class="secondary-conclusions">
+                        <h3>二级结论</h3>
+                        
+                        <!-- 立体几何公式 -->
+                        <h3 class="formula-category">立体几何</h3>
+                        <ul class="formula-list">
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_cuboid_volume.html'">
+                                <h3>长方体体积</h3>
+                                <div class="formula-content">V = abc</div>
+                                <p>长方体的体积公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_cube_volume.html'">
+                                <h3>正方体体积</h3>
+                                <div class="formula-content">V = a³</div>
+                                <p>正方体的体积公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_cylinder_volume.html'">
+                                <h3>圆柱体体积</h3>
+                                <div class="formula-content">V = πr²h</div>
+                                <p>圆柱体的体积公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_cone_volume.html'">
+                                <h3>圆锥体体积</h3>
+                                <div class="formula-content">V = (1/3)πr²h</div>
+                                <p>圆锥体的体积公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_sphere_volume.html'">
+                                <h3>球体体积</h3>
+                                <div class="formula-content">V = (4/3)πr³</div>
+                                <p>球体的体积公式</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_sphere_surface_area.html'">
+                                <h3>球体表面积</h3>
+                                <div class="formula-content">S = 4πr²</div>
+                                <p>球体的表面积公式</p>
+                            </li>
+                        </ul>
+                        
+                        <!-- 解析几何公式 -->
+                        <h3 class="formula-category">解析几何</h3>
+                        <ul class="formula-list">
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_distance_formula.html'">
+                                <h3>两点间距离公式</h3>
+                                <div class="formula-content">d = √[(x₂-x₁)² + (y₂-y₁)²]</div>
+                                <p>平面上两点间的距离</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_slope_formula.html'">
+                                <h3>直线斜率公式</h3>
+                                <div class="formula-content">k = (y₂-y₁)/(x₂-x₁)</div>
+                                <p>两点确定的直线斜率</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_point_line_distance.html'">
+                                <h3>点到直线距离公式</h3>
+                                <div class="formula-content">d = |Ax₀ + By₀ + C|/√(A² + B²)</div>
+                                <p>点(x₀,y₀)到直线Ax+By+C=0的距离</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_circle_equation.html'">
+                                <h3>圆的标准方程</h3>
+                                <div class="formula-content">(x-a)² + (y-b)² = r²</div>
+                                <p>圆心为(a,b)，半径为r的圆的方程</p>
+                            </li>
+                            
+                            <!-- 椭圆公式 -->
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_ellipse_equation.html'">
+                                <h3>椭圆标准方程（中心在原点）</h3>
+                                <div class="formula-content">x²/a² + y²/b² = 1 (a > b > 0)</div>
+                                <p>焦点在x轴上的椭圆标准方程</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_ellipse_focal.html'">
+                                <h3>椭圆的焦距</h3>
+                                <div class="formula-content">c² = a² - b²</div>
+                                <p>椭圆焦距与长半轴、短半轴的关系</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_ellipse_eccentricity.html'">
+                                <h3>椭圆的离心率</h3>
+                                <div class="formula-content">e = c/a (0 < e < 1)</div>
+                                <p>椭圆的离心率</p>
+                            </li>
+                            
+                            <!-- 双曲线公式 -->
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_hyperbola_equation.html'">
+                                <h3>双曲线标准方程（中心在原点）</h3>
+                                <div class="formula-content">x²/a² - y²/b² = 1</div>
+                                <p>焦点在x轴上的双曲线标准方程</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_hyperbola_focal.html'">
+                                <h3>双曲线的焦距</h3>
+                                <div class="formula-content">c² = a² + b²</div>
+                                <p>双曲线焦距与实半轴、虚半轴的关系</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_hyperbola_eccentricity.html'">
+                                <h3>双曲线的离心率</h3>
+                                <div class="formula-content">e = c/a (e > 1)</div>
+                                <p>双曲线的离心率</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_hyperbola_asymptotes.html'">
+                                <h3>双曲线的渐近线</h3>
+                                <div class="formula-content">y = ±(b/a)x</div>
+                                <p>焦点在x轴上的双曲线的渐近线方程</p>
+                            </li>
+                            
+                            <!-- 抛物线公式 -->
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_parabola_equation.html'">
+                                <h3>抛物线标准方程（开口向右）</h3>
+                                <div class="formula-content">y² = 4px (p > 0)</div>
+                                <p>焦点在x轴正半轴上的抛物线标准方程</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_parabola_focus.html'">
+                                <h3>抛物线的焦点</h3>
+                                <div class="formula-content">F(p, 0)</div>
+                                <p>抛物线y² = 4px的焦点坐标</p>
+                            </li>
+                            
+                            <li class="formula-item" onclick="window.location.href='geometry/explanation_parabola_directrix.html'">
+                                <h3>抛物线的准线</h3>
+                                <div class="formula-content">x = -p</div>
+                                <p>抛物线y² = 4px的准线方程</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 高中数理公式速查</p>
+        </footer>
+    </div>
+</body>
+</html>
